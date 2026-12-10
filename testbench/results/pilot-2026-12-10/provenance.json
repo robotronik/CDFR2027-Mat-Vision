@@ -1,0 +1,28 @@
+{
+  "dataset_id": "8b4db97a6b494664b4d36c5264f37467",
+  "opencv_version": "4.15.0-dev",
+  "complete_scenes": 2,
+  "images": 40,
+  "source_dataset": "testbench/datasets/pilot-2026-12-10",
+  "current_larger_recording": "Not collected or analysed by this export",
+  "sources": {
+    "solvers": {
+      "manifest.json": "a5283d6ad3fd36f8d6e7e07742f8b3c17677a4d77b862c23de4eae3e4a713188",
+      "results.jsonl": "2b8110ad31416366ea60a18297ee92b9ef74851af41ae28d00a1ecc47d0096b7",
+      "summary.json": "a49655e276ce5703b543e3ab79a62666071718168fe36e5974c7cb70f67c4957"
+    },
+    "corners": {
+      "manifest.json": "22bded9a46df508e2a6c2d3734dff4108aa99a7f4551e4df26f3f5007dd6b3e1",
+      "results.jsonl": "1fde79dde3672d65180b9eeaa07900f360e32b4a8b86ca6721b28158bf8fd203",
+      "summary.json": "80760dd1655476391fe6eb8a397e5a432b77f69fb39bfe6a303c1a7744a65c53"
+    }
+  },
+  "source_dataset_original_location": "data/pose-solvers-2026-12-10 (local ignored recording; PNGs not copied into this results folder)",
+  "image_dataset_included": true,
+  "packaged_input_sha256": {
+    "session.json": "0fde1cc535ca7b4f84f22a4ab4543b1508d3bceb30cc9001385e4ff77563c5a6",
+    "config.json": "44ffb61f8b89e330360659de762076a45ae01be42b0e150c3482cb723a75454d",
+    "intrinsics.json": "bc932dac4d1a070d6f3266ad7ea92da301cabb343eb4ec2dab827878b3aefc7c",
+    "initial-status.json": "3fc42f93f5b262b029a41555d621ae454a224e2acc18cec9929655df0f84d99d"
+  }
+}

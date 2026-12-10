@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "dataset_id": "8b4db97a6b494664b4d36c5264f37467",
+  "reported_latte_wall_time": "2026-10-12T10:21:50.817409+02:00",
+  "optics_policy": "observe_only_no_camera_controls_changed",
+  "conditions_sha256": "dbba4062f2396e3a93566b8c2eca08a5953b076ef4b3cd34beb54f7dc8c2294a",
+  "optics": {
+    "device": "/dev/v4l/by-id/usb-Global_Shutter_Camera_Global_Shutter_Camera_01.00.00-video-index0",
+    "focus_auto": 1,
+    "focus_absolute": 384,
+    "zoom_absolute": null
+  },
+  "block_height_mm": 110.0,
+  "scene_types": [
+    "marker",
+    "block",
+    "stack3"
+  ],
+  "suggested_positions": [
+    "center",
+    "top_left",
+    "top_right",
+    "bottom_left",
+    "bottom_right",
+    "top_edge",
+    "bottom_edge",
+    "left_edge",
+    "right_edge"
+  ],
+  "cases": [
+    {
+      "id": "001-block-center",
+      "kind": "block",
+      "position": "center",
+      "status": "complete",
+      "metadata": "001-block-center/case.json"
+    },
+    {
+      "id": "002-block-far",
+      "kind": "block",
+      "position": "far",
+      "status": "complete",
+      "metadata": "002-block-far/case.json"
+    }
+  ],
+  "purpose": "Offline comparison of identical full-resolution frames. X/Y and yaw truth are unknown; heights and physical counts are labelled."
+}

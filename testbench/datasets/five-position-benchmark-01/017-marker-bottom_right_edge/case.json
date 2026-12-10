@@ -1,0 +1,208 @@
+{
+  "id": "017-marker-bottom_right_edge",
+  "kind": "marker",
+  "position_label": "bottom_right_edge",
+  "notes": "Near the bottom-right edge AS SEEN IN THE CAMERA IMAGE.",
+  "status": "complete",
+  "requested_images": 5,
+  "images": [
+    {
+      "file": "frame-001.png",
+      "width": 1920,
+      "height": 1200,
+      "sha256": "1816ce3da58df99333de380ceb06df09c07acc91354e818b904331986f4731da",
+      "identical_pixels_to_earlier_image": false,
+      "request_elapsed_s": 0.042276202999346424,
+      "frame_counter_before": 49006,
+      "frame_counter_after": 49014
+    },
+    {
+      "file": "frame-002.png",
+      "width": 1920,
+      "height": 1200,
+      "sha256": "9bbc50719de9252fb1e760cfdce48dc80f34a890f80782687a310ac3208e6759",
+      "identical_pixels_to_earlier_image": false,
+      "request_elapsed_s": 0.21121032200062473,
+      "frame_counter_before": 49016,
+      "frame_counter_after": 49023
+    },
+    {
+      "file": "frame-003.png",
+      "width": 1920,
+      "height": 1200,
+      "sha256": "1cd6ef0ef5cb804a52845ee7b086797137cc24a73086a7dec6f1867f96d22ae1",
+      "identical_pixels_to_earlier_image": false,
+      "request_elapsed_s": 0.41117477800071356,
+      "frame_counter_before": 49028,
+      "frame_counter_after": 49035
+    },
+    {
+      "file": "frame-004.png",
+      "width": 1920,
+      "height": 1200,
+      "sha256": "f76f38a47bc82fe0423ba8e2338174b56da703d76d245c057575b2fd581876bd",
+      "identical_pixels_to_earlier_image": false,
+      "request_elapsed_s": 0.6115623120003875,
+      "frame_counter_before": 49040,
+      "frame_counter_after": 49046
+    },
+    {
+      "file": "frame-005.png",
+      "width": 1920,
+      "height": 1200,
+      "sha256": "30f3cf9e22569c63a9ee934091347864680209e99d18984cf16edacee529bad0",
+      "identical_pixels_to_earlier_image": false,
+      "request_elapsed_s": 0.8114736640000046,
+      "frame_counter_before": 49052,
+      "frame_counter_after": 49058
+    }
+  ],
+  "plan_scene_id": "marker_bottom_right_edge",
+  "ground_truth": {
+    "physical_block_count": 0,
+    "bare_marker_count": 1,
+    "block_center_z_mm": [],
+    "horizontal_top_face_marker_z_mm": [],
+    "vertical_side_face_marker_z_mm": [],
+    "bare_marker_z_mm": 0.0,
+    "x_y_mm": null,
+    "yaw_deg": null,
+    "visible_faces": null,
+    "assumptions": "Marker flat on table, or flat blocks stacked directly from table; no gaps. Face heights are geometry, not a claim that every face is visible. X/Y and yaw are unmeasured; position names are camera-view labels."
+  },
+  "initial_status": {
+    "block_stream": {
+      "enabled": false,
+      "last_datagram_bytes": 0,
+      "last_error": "",
+      "overflow_packets": 0,
+      "packet_sequence": 0,
+      "packets_sent": 0,
+      "ready_errors": [
+        "block stream is disabled",
+        "marker alignment has not been confirmed",
+        "zone geometry has not been confirmed",
+        "configure quarry, blue_base and yellow_base polygons",
+        "select blue or yellow team_color",
+        "UDP destination is not configured"
+      ],
+      "replaced_pending_snapshots": 0,
+      "running": false,
+      "send_errors": 0,
+      "session": "0",
+      "team_color": ""
+    },
+    "camera": {
+      "device": "/dev/v4l/by-id/usb-Global_Shutter_Camera_Global_Shutter_Camera_01.00.00-video-index0",
+      "fourcc": "MJPG",
+      "fps": 90.0,
+      "height": 1200,
+      "opened": true,
+      "requested": {
+        "fourcc": "MJPG",
+        "fps": 90,
+        "height": 1200,
+        "width": 1920
+      },
+      "threaded_capture": {
+        "capture_failures": 0,
+        "captured": 59840,
+        "consumer_wait_mean_ms": 0.34736176005424957,
+        "decoded_queue_max_ms": 35.16485100053251,
+        "decoded_queue_mean_ms": 9.242674194720337,
+        "delivered": 49003,
+        "enabled": true,
+        "last_delivered_sequence": 59839,
+        "last_error": "",
+        "overwritten_waiting_frames": 10836,
+        "producer_read_mean_ms": 19.353012739672522,
+        "waiting_capacity": 1,
+        "waiting_frame": true
+      },
+      "width": 1920
+    },
+    "error": "",
+    "intrinsics": {
+      "calibrated_at": "2026-10-12T12:18:01",
+      "camera_matrix": [
+        [
+          607.0326062982555,
+          0.0,
+          987.177562784147
+        ],
+        [
+          0.0,
+          603.7061186642154,
+          504.62182578340304
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "dist_coeffs": [
+        0.0740016494752565,
+        0.6157799040621481,
+        -0.00013662237317682812,
+        -0.0006584621564189456,
+        0.06563516842002266,
+        0.07720162427963899,
+        0.5890680797023995,
+        0.10514435406855793,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "fov_x_deg": 115.39,
+      "fov_y_deg": 89.65,
+      "frames": 20,
+      "image_size": [
+        1920,
+        1200
+      ],
+      "rms": 0.30239919863244585,
+      "source": "/home/visiontronik/CDFR2027-Mat-Vision-block-test/data/camera_calibration-height-test-02.json"
+    },
+    "intrinsics_warning": "",
+    "mode": "detect",
+    "objects_count": 1,
+    "running": true,
+    "stats": {
+      "aruco_ms": 22.74,
+      "detections": 1,
+      "failed": 0,
+      "fps": 40.4,
+      "frames": 49002,
+      "last_frame_ts": 1791800715.5695217,
+      "last_proc_ms": 22.49,
+      "proc_ms": 24.74,
+      "proc_ms_max": 33.18
+    },
+    "table": {
+      "camera_position": {
+        "a": -89.15,
+        "x": -1018.59,
+        "y": 5.98,
+        "z": 1133.96
+      },
+      "inliers": 16,
+      "ok": true,
+      "points": 16,
+      "reason": "",
+      "residual_px": 1.33,
+      "used_ids": [
+        20,
+        21,
+        22,
+        23
+      ]
+    },
+    "uptime_s": 1159.1
+  },
+  "frame_counter_note": "Counters bracket snapshot requests; not exact image timestamps. Each request waits for a newer frame than the previous request's upper bound.",
+  "duration_s": 0.9426430290004646
+}

@@ -1,0 +1,62 @@
+{
+  "dataset_id": "8b4db97a6b494664b4d36c5264f37467",
+  "scenes": {
+    "001-block-center": {
+      "faces": {
+        "face_1": {
+          "expected_marker_z_mm": 110,
+          "face_type": "top",
+          "image_centre_px": [
+            987.964111328125,
+            426.88482666015625
+          ],
+          "block_level": 1,
+          "expected_center_z_mm": 55
+        },
+        "face_2": {
+          "expected_marker_z_mm": 55,
+          "face_type": "side",
+          "image_centre_px": [
+            987.1636962890625,
+            458.3681640625
+          ],
+          "block_level": 1,
+          "expected_center_z_mm": 55
+        }
+      },
+      "kind": "block",
+      "reference_file": "frame-001.png",
+      "scene": "001-block-center",
+      "reviewed": true
+    },
+    "002-block-far": {
+      "faces": {
+        "face_1": {
+          "expected_marker_z_mm": 55,
+          "face_type": "side",
+          "image_centre_px": [
+            988.3607788085938,
+            254.28025817871094
+          ],
+          "block_level": 1,
+          "expected_center_z_mm": 55
+        },
+        "face_2": {
+          "face_type": "top",
+          "expected_marker_z_mm": 110,
+          "image_centre_px": [
+            988.8588256835938,
+            229.99710083007812
+          ],
+          "reference_file": "frame-002.png",
+          "block_level": 1,
+          "expected_center_z_mm": 55
+        }
+      },
+      "kind": "block",
+      "reference_file": "frame-001.png",
+      "scene": "002-block-far",
+      "reviewed": true
+    }
+  }
+}

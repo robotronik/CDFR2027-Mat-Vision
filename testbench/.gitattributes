@@ -1,0 +1,2 @@
+# Raw PNGs use regular Git; do not apply text conversion or an inherited LFS filter.
+datasets/**/*.png binary -filter

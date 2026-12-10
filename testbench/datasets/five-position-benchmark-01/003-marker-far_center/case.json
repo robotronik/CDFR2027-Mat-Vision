@@ -1,0 +1,208 @@
+{
+  "id": "003-marker-far_center",
+  "kind": "marker",
+  "position_label": "far_center",
+  "notes": "On the camera centreline, near the far edge.",
+  "status": "complete",
+  "requested_images": 5,
+  "images": [
+    {
+      "file": "frame-001.png",
+      "width": 1920,
+      "height": 1200,
+      "sha256": "dbe9c44ee5eb418d3fd768c56b499487ba7ebb76aa40483a854cf723f88fed0b",
+      "identical_pixels_to_earlier_image": false,
+      "request_elapsed_s": 0.03672508900126559,
+      "frame_counter_before": 5921,
+      "frame_counter_after": 5928
+    },
+    {
+      "file": "frame-002.png",
+      "width": 1920,
+      "height": 1200,
+      "sha256": "2af0b5d4e8a9b146a48a2f196a35535d323c16f5239182feccdd1028461d1aa3",
+      "identical_pixels_to_earlier_image": false,
+      "request_elapsed_s": 0.2053742060015793,
+      "frame_counter_before": 5930,
+      "frame_counter_after": 5937
+    },
+    {
+      "file": "frame-003.png",
+      "width": 1920,
+      "height": 1200,
+      "sha256": "cabe6033e1818e5129eea3988ae7ddaabc0a26c221c25e6a8a8dce1131df2303",
+      "identical_pixels_to_earlier_image": false,
+      "request_elapsed_s": 0.40537214600044535,
+      "frame_counter_before": 5942,
+      "frame_counter_after": 5949
+    },
+    {
+      "file": "frame-004.png",
+      "width": 1920,
+      "height": 1200,
+      "sha256": "c6149482af7a9788871bae2364ae99012b0355dface7936186993d5bdba00598",
+      "identical_pixels_to_earlier_image": false,
+      "request_elapsed_s": 0.6053537190000498,
+      "frame_counter_before": 5954,
+      "frame_counter_after": 5960
+    },
+    {
+      "file": "frame-005.png",
+      "width": 1920,
+      "height": 1200,
+      "sha256": "f001cfbfa1b7633f8712a5769f7bfb1c07c52e1891a2c905859a47a57065a969",
+      "identical_pixels_to_earlier_image": false,
+      "request_elapsed_s": 0.8056088820012519,
+      "frame_counter_before": 5965,
+      "frame_counter_after": 5972
+    }
+  ],
+  "plan_scene_id": "marker_far_center",
+  "ground_truth": {
+    "physical_block_count": 0,
+    "bare_marker_count": 1,
+    "block_center_z_mm": [],
+    "horizontal_top_face_marker_z_mm": [],
+    "vertical_side_face_marker_z_mm": [],
+    "bare_marker_z_mm": 0.0,
+    "x_y_mm": null,
+    "yaw_deg": null,
+    "visible_faces": null,
+    "assumptions": "Marker flat on table, or flat blocks stacked directly from table; no gaps. Face heights are geometry, not a claim that every face is visible. X/Y and yaw are unmeasured; position names are camera-view labels."
+  },
+  "initial_status": {
+    "block_stream": {
+      "enabled": false,
+      "last_datagram_bytes": 0,
+      "last_error": "",
+      "overflow_packets": 0,
+      "packet_sequence": 0,
+      "packets_sent": 0,
+      "ready_errors": [
+        "block stream is disabled",
+        "marker alignment has not been confirmed",
+        "zone geometry has not been confirmed",
+        "configure quarry, blue_base and yellow_base polygons",
+        "select blue or yellow team_color",
+        "UDP destination is not configured"
+      ],
+      "replaced_pending_snapshots": 0,
+      "running": false,
+      "send_errors": 0,
+      "session": "0",
+      "team_color": ""
+    },
+    "camera": {
+      "device": "/dev/v4l/by-id/usb-Global_Shutter_Camera_Global_Shutter_Camera_01.00.00-video-index0",
+      "fourcc": "MJPG",
+      "fps": 90.0,
+      "height": 1200,
+      "opened": true,
+      "requested": {
+        "fourcc": "MJPG",
+        "fps": 90,
+        "height": 1200,
+        "width": 1920
+      },
+      "threaded_capture": {
+        "capture_failures": 0,
+        "captured": 7363,
+        "consumer_wait_mean_ms": 0.44770991364629303,
+        "decoded_queue_max_ms": 28.053932001814246,
+        "decoded_queue_mean_ms": 8.980389876141338,
+        "delivered": 5918,
+        "enabled": true,
+        "last_delivered_sequence": 7363,
+        "last_error": "",
+        "overwritten_waiting_frames": 1445,
+        "producer_read_mean_ms": 18.738159952872437,
+        "waiting_capacity": 1,
+        "waiting_frame": false
+      },
+      "width": 1920
+    },
+    "error": "",
+    "intrinsics": {
+      "calibrated_at": "2026-10-12T12:18:01",
+      "camera_matrix": [
+        [
+          607.0326062982555,
+          0.0,
+          987.177562784147
+        ],
+        [
+          0.0,
+          603.7061186642154,
+          504.62182578340304
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "dist_coeffs": [
+        0.0740016494752565,
+        0.6157799040621481,
+        -0.00013662237317682812,
+        -0.0006584621564189456,
+        0.06563516842002266,
+        0.07720162427963899,
+        0.5890680797023995,
+        0.10514435406855793,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "fov_x_deg": 115.39,
+      "fov_y_deg": 89.65,
+      "frames": 20,
+      "image_size": [
+        1920,
+        1200
+      ],
+      "rms": 0.30239919863244585,
+      "source": "/home/visiontronik/CDFR2027-Mat-Vision-block-test/data/camera_calibration-height-test-02.json"
+    },
+    "intrinsics_warning": "",
+    "mode": "detect",
+    "objects_count": 2,
+    "running": true,
+    "stats": {
+      "aruco_ms": 22.56,
+      "detections": 2,
+      "failed": 0,
+      "fps": 40.8,
+      "frames": 5917,
+      "last_frame_ts": 1791799695.1710033,
+      "last_proc_ms": 27.82,
+      "proc_ms": 24.48,
+      "proc_ms_max": 33.48
+    },
+    "table": {
+      "camera_position": {
+        "a": -89.15,
+        "x": -1019.42,
+        "y": 7.06,
+        "z": 1133.38
+      },
+      "inliers": 16,
+      "ok": true,
+      "points": 16,
+      "reason": "",
+      "residual_px": 1.32,
+      "used_ids": [
+        20,
+        21,
+        22,
+        23
+      ]
+    },
+    "uptime_s": 138.7
+  },
+  "frame_counter_note": "Counters bracket snapshot requests; not exact image timestamps. Each request waits for a newer frame than the previous request's upper bound.",
+  "duration_s": 0.939297915001589
+}

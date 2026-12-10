@@ -1,0 +1,9 @@
+{
+  "polling_attempts": 40,
+  "usable_snapshots": 40,
+  "unusable_or_unchanged_snapshots": 0,
+  "saved_marker_observations": 80,
+  "empty_usable_snapshots": 0,
+  "mean_visible_marker_faces": 2.0,
+  "note": "Per-face XYZ/yaw averages require positional association; no averaging by row or marker ID was performed."
+}

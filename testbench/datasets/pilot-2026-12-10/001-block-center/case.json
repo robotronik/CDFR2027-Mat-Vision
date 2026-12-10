@@ -1,0 +1,363 @@
+{
+  "id": "001-block-center",
+  "kind": "block",
+  "position_label": "center",
+  "notes": "",
+  "status": "complete",
+  "requested_images": 20,
+  "images": [
+    {
+      "file": "frame-001.png",
+      "width": 1920,
+      "height": 1200,
+      "sha256": "0fbaf88aa89b75e058a51f7d77db3635f5f75d22e78ad2e2dc147abf64c5792a",
+      "identical_pixels_to_earlier_image": false,
+      "request_elapsed_s": 0.06538471100020615,
+      "frame_counter_before": 3750,
+      "frame_counter_after": 3757
+    },
+    {
+      "file": "frame-002.png",
+      "width": 1920,
+      "height": 1200,
+      "sha256": "7ffca18b6cf09608d2769f87ca061c104f077e5ee1af128ec446611fed057935",
+      "identical_pixels_to_earlier_image": false,
+      "request_elapsed_s": 0.23462196500031496,
+      "frame_counter_before": 3760,
+      "frame_counter_after": 3767
+    },
+    {
+      "file": "frame-003.png",
+      "width": 1920,
+      "height": 1200,
+      "sha256": "aeadfd0b30205546758b889b811eb698f901b7b7edad98393efe2f85a644732e",
+      "identical_pixels_to_earlier_image": false,
+      "request_elapsed_s": 0.43478005000042685,
+      "frame_counter_before": 3772,
+      "frame_counter_after": 3778
+    },
+    {
+      "file": "frame-004.png",
+      "width": 1920,
+      "height": 1200,
+      "sha256": "b40e4b7467b6f541e93bdcbeb837e97a5c87565225f193b74304793a60e29446",
+      "identical_pixels_to_earlier_image": false,
+      "request_elapsed_s": 0.6346757350002008,
+      "frame_counter_before": 3783,
+      "frame_counter_after": 3790
+    },
+    {
+      "file": "frame-005.png",
+      "width": 1920,
+      "height": 1200,
+      "sha256": "96ccd17046fb7027a26ed3a12079eb07d7c285fe127f47964eba6185520ca125",
+      "identical_pixels_to_earlier_image": false,
+      "request_elapsed_s": 0.8347300010000254,
+      "frame_counter_before": 3795,
+      "frame_counter_after": 3802
+    },
+    {
+      "file": "frame-006.png",
+      "width": 1920,
+      "height": 1200,
+      "sha256": "9f2a0ed92b367c9bce7cd2b3ba62598468ad711513e0bae29f6d0330eb95efaf",
+      "identical_pixels_to_earlier_image": false,
+      "request_elapsed_s": 1.0346028680000927,
+      "frame_counter_before": 3807,
+      "frame_counter_after": 3813
+    },
+    {
+      "file": "frame-007.png",
+      "width": 1920,
+      "height": 1200,
+      "sha256": "f743cdc9e734f3aa1ceabe7c0f9f003bb444e1c41759806f2497a592502a657d",
+      "identical_pixels_to_earlier_image": false,
+      "request_elapsed_s": 1.2347576290003417,
+      "frame_counter_before": 3818,
+      "frame_counter_after": 3825
+    },
+    {
+      "file": "frame-008.png",
+      "width": 1920,
+      "height": 1200,
+      "sha256": "f412ef00b7dec6b3094f33e31175f6f6a92e9750f24c48e998733a7b525dce58",
+      "identical_pixels_to_earlier_image": false,
+      "request_elapsed_s": 1.4346206630002598,
+      "frame_counter_before": 3830,
+      "frame_counter_after": 3837
+    },
+    {
+      "file": "frame-009.png",
+      "width": 1920,
+      "height": 1200,
+      "sha256": "f53010ba680259230244b55fce5245c43a3bcd6fdb302d03c30c0dc71013db2e",
+      "identical_pixels_to_earlier_image": false,
+      "request_elapsed_s": 1.634715387000142,
+      "frame_counter_before": 3842,
+      "frame_counter_after": 3849
+    },
+    {
+      "file": "frame-010.png",
+      "width": 1920,
+      "height": 1200,
+      "sha256": "6df57086662fac3885187811a7eb1cd98f2236c985bf23af09e6ec7730a4fa6a",
+      "identical_pixels_to_earlier_image": false,
+      "request_elapsed_s": 1.834630739000204,
+      "frame_counter_before": 3854,
+      "frame_counter_after": 3860
+    },
+    {
+      "file": "frame-011.png",
+      "width": 1920,
+      "height": 1200,
+      "sha256": "31959460104c59405857c63c3dad3420b9e2d3d5cd7b8daa0b53ea0e14c4d279",
+      "identical_pixels_to_earlier_image": false,
+      "request_elapsed_s": 2.0350811810003506,
+      "frame_counter_before": 3866,
+      "frame_counter_after": 3872
+    },
+    {
+      "file": "frame-012.png",
+      "width": 1920,
+      "height": 1200,
+      "sha256": "88024c5e8d77ba12c7ba1981e753e6a6b65eaaa503b0698b69db09ea1c9297dd",
+      "identical_pixels_to_earlier_image": false,
+      "request_elapsed_s": 2.2347479470004146,
+      "frame_counter_before": 3878,
+      "frame_counter_after": 3884
+    },
+    {
+      "file": "frame-013.png",
+      "width": 1920,
+      "height": 1200,
+      "sha256": "106b7705734eee9f77f22de0fda8dc8c504b46afebf8cd0d37974aee0957d53b",
+      "identical_pixels_to_earlier_image": false,
+      "request_elapsed_s": 2.434794448000048,
+      "frame_counter_before": 3889,
+      "frame_counter_after": 3896
+    },
+    {
+      "file": "frame-014.png",
+      "width": 1920,
+      "height": 1200,
+      "sha256": "e373b6e7a7fb07f1e60df88887a5080b345e9150a10f56e889afe9b8f71dc471",
+      "identical_pixels_to_earlier_image": false,
+      "request_elapsed_s": 2.6346353400003863,
+      "frame_counter_before": 3901,
+      "frame_counter_after": 3908
+    },
+    {
+      "file": "frame-015.png",
+      "width": 1920,
+      "height": 1200,
+      "sha256": "71dbbf6e194744ecbc7a153fe7230a16f9b5e4c2292970dd9131ce9d1ad7d601",
+      "identical_pixels_to_earlier_image": false,
+      "request_elapsed_s": 2.834625958000288,
+      "frame_counter_before": 3913,
+      "frame_counter_after": 3919
+    },
+    {
+      "file": "frame-016.png",
+      "width": 1920,
+      "height": 1200,
+      "sha256": "68f6a0bc491f325062564f2e895df597cfc056692f09f8b6c01f3e2a9830eb9d",
+      "identical_pixels_to_earlier_image": false,
+      "request_elapsed_s": 3.0349863880001067,
+      "frame_counter_before": 3924,
+      "frame_counter_after": 3931
+    },
+    {
+      "file": "frame-017.png",
+      "width": 1920,
+      "height": 1200,
+      "sha256": "103b2ab05bad781bad27653c531d1fb7116b49c13402b3ddb07e0649d51f0c2a",
+      "identical_pixels_to_earlier_image": false,
+      "request_elapsed_s": 3.2346682900001724,
+      "frame_counter_before": 3936,
+      "frame_counter_after": 3943
+    },
+    {
+      "file": "frame-018.png",
+      "width": 1920,
+      "height": 1200,
+      "sha256": "4ba24ede9ebb4ba6073902ecb890c10a9a57a8451a76015899b61d66a0c5edfb",
+      "identical_pixels_to_earlier_image": false,
+      "request_elapsed_s": 3.4346583500000634,
+      "frame_counter_before": 3948,
+      "frame_counter_after": 3955
+    },
+    {
+      "file": "frame-019.png",
+      "width": 1920,
+      "height": 1200,
+      "sha256": "6792f46e3599162d46a8fa9a509e97c42d6faee181ecbe900fbef53ec9eb2aa3",
+      "identical_pixels_to_earlier_image": false,
+      "request_elapsed_s": 3.6346497170002294,
+      "frame_counter_before": 3960,
+      "frame_counter_after": 3966
+    },
+    {
+      "file": "frame-020.png",
+      "width": 1920,
+      "height": 1200,
+      "sha256": "a9ee6699161e0a571b35dd8d1256fc754e4235b961b50301f20fc4e997a95aae",
+      "identical_pixels_to_earlier_image": false,
+      "request_elapsed_s": 3.83502614300005,
+      "frame_counter_before": 3971,
+      "frame_counter_after": 3978
+    }
+  ],
+  "ground_truth": {
+    "physical_block_count": 1,
+    "bare_marker_count": 0,
+    "block_center_z_mm": [
+      55.0
+    ],
+    "horizontal_top_face_marker_z_mm": [
+      110.0
+    ],
+    "vertical_side_face_marker_z_mm": [
+      55.0
+    ],
+    "bare_marker_z_mm": null,
+    "x_y_mm": null,
+    "yaw_deg": null,
+    "visible_faces": null,
+    "assumptions": "Marker flat on table, or flat blocks stacked directly from table; no gaps. Face heights are geometry, not a claim that every face is visible. X/Y and yaw are unmeasured; position names are camera-view labels."
+  },
+  "initial_status": {
+    "block_stream": {
+      "enabled": false,
+      "last_datagram_bytes": 0,
+      "last_error": "",
+      "overflow_packets": 0,
+      "packet_sequence": 0,
+      "packets_sent": 0,
+      "ready_errors": [
+        "block stream is disabled",
+        "marker alignment has not been confirmed",
+        "zone geometry has not been confirmed",
+        "configure quarry, blue_base and yellow_base polygons",
+        "select blue or yellow team_color",
+        "UDP destination is not configured"
+      ],
+      "replaced_pending_snapshots": 0,
+      "running": false,
+      "send_errors": 0,
+      "session": "0",
+      "team_color": ""
+    },
+    "camera": {
+      "device": "/dev/v4l/by-id/usb-Global_Shutter_Camera_Global_Shutter_Camera_01.00.00-video-index0",
+      "fourcc": "MJPG",
+      "fps": 90.0,
+      "height": 1200,
+      "opened": true,
+      "requested": {
+        "fourcc": "MJPG",
+        "fps": 90,
+        "height": 1200,
+        "width": 1920
+      },
+      "threaded_capture": {
+        "capture_failures": 0,
+        "captured": 4676,
+        "consumer_wait_mean_ms": 0.21287258345166218,
+        "decoded_queue_max_ms": 26.295830000191927,
+        "decoded_queue_mean_ms": 9.007651084660738,
+        "delivered": 3745,
+        "enabled": true,
+        "last_delivered_sequence": 4676,
+        "last_error": "",
+        "overwritten_waiting_frames": 931,
+        "producer_read_mean_ms": 18.772711125738944,
+        "waiting_capacity": 1,
+        "waiting_frame": false
+      },
+      "width": 1920
+    },
+    "error": "",
+    "intrinsics": {
+      "calibrated_at": "2026-10-12T12:18:01",
+      "camera_matrix": [
+        [
+          607.0326062982555,
+          0.0,
+          987.177562784147
+        ],
+        [
+          0.0,
+          603.7061186642154,
+          504.62182578340304
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "dist_coeffs": [
+        0.0740016494752565,
+        0.6157799040621481,
+        -0.00013662237317682812,
+        -0.0006584621564189456,
+        0.06563516842002266,
+        0.07720162427963899,
+        0.5890680797023995,
+        0.10514435406855793,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "fov_x_deg": 115.39,
+      "fov_y_deg": 89.65,
+      "frames": 20,
+      "image_size": [
+        1920,
+        1200
+      ],
+      "rms": 0.30239919863244585,
+      "source": "/home/visiontronik/CDFR2027-Mat-Vision-block-test/data/camera_calibration-height-test-02.json"
+    },
+    "intrinsics_warning": "",
+    "mode": "detect",
+    "objects_count": 2,
+    "running": true,
+    "stats": {
+      "aruco_ms": 22.6,
+      "detections": 2,
+      "failed": 0,
+      "fps": 40.8,
+      "frames": 3744,
+      "last_frame_ts": 1791793390.3425515,
+      "last_proc_ms": 22.47,
+      "proc_ms": 24.49,
+      "proc_ms_max": 43.22
+    },
+    "table": {
+      "camera_position": {
+        "a": -89.11,
+        "x": -1020.56,
+        "y": 3.84,
+        "z": 1134.21
+      },
+      "inliers": 16,
+      "ok": true,
+      "points": 16,
+      "reason": "",
+      "residual_px": 1.27,
+      "used_ids": [
+        20,
+        21,
+        22,
+        23
+      ]
+    },
+    "uptime_s": 88.5
+  },
+  "frame_counter_note": "Counters bracket snapshot requests; not exact image timestamps. Each request waits for a newer frame than the previous request's upper bound.",
+  "duration_s": 3.9709032510004363
+}

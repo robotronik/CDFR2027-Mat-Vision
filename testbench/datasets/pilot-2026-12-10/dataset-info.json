@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "dataset_id": "8b4db97a6b494664b4d36c5264f37467",
+  "plan_name": null,
+  "planned_scenes": null,
+  "planned_images": null,
+  "complete_scenes": 2,
+  "complete_images": 40,
+  "incomplete_attempts": 0,
+  "image_size": [
+    1920,
+    1200
+  ],
+  "snapshots_sha256": {
+    "session.json": "0fde1cc535ca7b4f84f22a4ab4543b1508d3bceb30cc9001385e4ff77563c5a6",
+    "config.json": "44ffb61f8b89e330360659de762076a45ae01be42b0e150c3482cb723a75454d",
+    "intrinsics.json": "bc932dac4d1a070d6f3266ad7ea92da301cabb343eb4ec2dab827878b3aefc7c",
+    "initial-status.json": "3fc42f93f5b262b029a41555d621ae454a224e2acc18cec9929655df0f84d99d"
+  },
+  "png_files": 40,
+  "png_bytes": 105339540,
+  "conditions_sha256": "dbba4062f2396e3a93566b8c2eca08a5953b076ef4b3cd34beb54f7dc8c2294a",
+  "clock_note": "Wall-clock values are retained as recorded; they are not a validated capture date.",
+  "source_policy": "Raw images and original capture metadata are preserved; generated analysis belongs outside the dataset.",
+  "origin": "Existing 40-image pilot, copied with all original PNG/capture metadata unchanged; no planned-scene file manufactured."
+}

@@ -1,0 +1,158 @@
+{
+  "schema_version": 1,
+  "dataset_id": "b572d0b6164f45708ca519c5af74f0f3",
+  "reported_latte_wall_time": "2026-10-14T11:47:58.733834+02:00",
+  "conditions_sha256": "76cb171d65857b938ee30db957b69db64227073f1689b18e8de407954e449201",
+  "optics": {
+    "device": "/dev/video0",
+    "focus_auto": 0,
+    "focus_absolute": 10,
+    "zoom_absolute": 100
+  },
+  "block_height_mm": 110.0,
+  "scene_types": [
+    "marker",
+    "block",
+    "stack3"
+  ],
+  "suggested_positions": [
+    "center",
+    "top_left",
+    "top_right",
+    "bottom_left",
+    "bottom_right",
+    "top_edge",
+    "bottom_edge",
+    "left_edge",
+    "right_edge"
+  ],
+  "cases": [
+    {
+      "id": "001-marker-center",
+      "kind": "marker",
+      "position": "center",
+      "status": "complete",
+      "metadata": "001-marker-center/case.json"
+    },
+    {
+      "id": "002-marker-top",
+      "kind": "marker",
+      "position": "top",
+      "status": "complete",
+      "metadata": "002-marker-top/case.json"
+    },
+    {
+      "id": "003-marker-top",
+      "kind": "marker",
+      "position": "top",
+      "status": "complete",
+      "metadata": "003-marker-top/case.json"
+    },
+    {
+      "id": "004-marker-right",
+      "kind": "marker",
+      "position": "right",
+      "status": "complete",
+      "metadata": "004-marker-right/case.json"
+    },
+    {
+      "id": "005-marker-center",
+      "kind": "marker",
+      "position": "center",
+      "status": "complete",
+      "metadata": "005-marker-center/case.json"
+    },
+    {
+      "id": "006-marker-top",
+      "kind": "marker",
+      "position": "top",
+      "status": "complete",
+      "metadata": "006-marker-top/case.json"
+    },
+    {
+      "id": "007-block-center",
+      "kind": "block",
+      "position": "center",
+      "status": "complete",
+      "metadata": "007-block-center/case.json"
+    },
+    {
+      "id": "008-block-top",
+      "kind": "block",
+      "position": "top",
+      "status": "complete",
+      "metadata": "008-block-top/case.json"
+    },
+    {
+      "id": "009-block-top",
+      "kind": "block",
+      "position": "top",
+      "status": "complete",
+      "metadata": "009-block-top/case.json"
+    },
+    {
+      "id": "010-block-right",
+      "kind": "block",
+      "position": "right",
+      "status": "complete",
+      "metadata": "010-block-right/case.json"
+    },
+    {
+      "id": "011-block-center",
+      "kind": "block",
+      "position": "center",
+      "status": "complete",
+      "metadata": "011-block-center/case.json"
+    },
+    {
+      "id": "012-block-top",
+      "kind": "block",
+      "position": "top",
+      "status": "complete",
+      "metadata": "012-block-top/case.json"
+    },
+    {
+      "id": "013-stack3-center",
+      "kind": "stack3",
+      "position": "center",
+      "status": "complete",
+      "metadata": "013-stack3-center/case.json"
+    },
+    {
+      "id": "014-stack3-top",
+      "kind": "stack3",
+      "position": "top",
+      "status": "complete",
+      "metadata": "014-stack3-top/case.json"
+    },
+    {
+      "id": "015-stack3-top",
+      "kind": "stack3",
+      "position": "top",
+      "status": "complete",
+      "metadata": "015-stack3-top/case.json"
+    },
+    {
+      "id": "016-stack3-right",
+      "kind": "stack3",
+      "position": "right",
+      "status": "complete",
+      "metadata": "016-stack3-right/case.json"
+    },
+    {
+      "id": "017-stack3-center",
+      "kind": "stack3",
+      "position": "center",
+      "status": "complete",
+      "metadata": "017-stack3-center/case.json"
+    },
+    {
+      "id": "018-stack3-top",
+      "kind": "stack3",
+      "position": "top",
+      "status": "complete",
+      "metadata": "018-stack3-top/case.json"
+    }
+  ],
+  "purpose": "Offline comparison of identical full-resolution frames. X/Y and yaw truth are unknown; heights and physical counts are labelled."
+}

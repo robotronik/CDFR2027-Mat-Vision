@@ -1,0 +1,136 @@
+{
+  "schema_version": 1,
+  "name": "Five positions, three scene types",
+  "coordinate_convention": "Position names refer to the camera view. They are placement instructions, NOT measured table XY ground truth.",
+  "frames_per_scene": 5,
+  "block_height_mm": 110,
+  "positions": [
+    {
+      "id": "near_center",
+      "instruction": "On the camera centreline, close to the camera."
+    },
+    {
+      "id": "mid_center",
+      "instruction": "On the camera centreline, near the table centre."
+    },
+    {
+      "id": "far_center",
+      "instruction": "On the camera centreline, near the far edge."
+    },
+    {
+      "id": "top_left_edge",
+      "instruction": "Near the top-left edge AS SEEN IN THE CAMERA IMAGE."
+    },
+    {
+      "id": "bottom_left_edge",
+      "instruction": "Near the bottom-left edge AS SEEN IN THE CAMERA IMAGE."
+    }
+  ],
+  "scenes": [
+    {
+      "id": "marker_near_center",
+      "kind": "marker",
+      "position": "near_center",
+      "frames": 5,
+      "instruction": "On the camera centreline, close to the camera."
+    },
+    {
+      "id": "marker_mid_center",
+      "kind": "marker",
+      "position": "mid_center",
+      "frames": 5,
+      "instruction": "On the camera centreline, near the table centre."
+    },
+    {
+      "id": "marker_far_center",
+      "kind": "marker",
+      "position": "far_center",
+      "frames": 5,
+      "instruction": "On the camera centreline, near the far edge."
+    },
+    {
+      "id": "marker_top_left_edge",
+      "kind": "marker",
+      "position": "top_left_edge",
+      "frames": 5,
+      "instruction": "Near the top-left edge AS SEEN IN THE CAMERA IMAGE."
+    },
+    {
+      "id": "marker_bottom_left_edge",
+      "kind": "marker",
+      "position": "bottom_left_edge",
+      "frames": 5,
+      "instruction": "Near the bottom-left edge AS SEEN IN THE CAMERA IMAGE."
+    },
+    {
+      "id": "block_near_center",
+      "kind": "block",
+      "position": "near_center",
+      "frames": 5,
+      "instruction": "On the camera centreline, close to the camera."
+    },
+    {
+      "id": "block_mid_center",
+      "kind": "block",
+      "position": "mid_center",
+      "frames": 5,
+      "instruction": "On the camera centreline, near the table centre."
+    },
+    {
+      "id": "block_far_center",
+      "kind": "block",
+      "position": "far_center",
+      "frames": 5,
+      "instruction": "On the camera centreline, near the far edge."
+    },
+    {
+      "id": "block_top_left_edge",
+      "kind": "block",
+      "position": "top_left_edge",
+      "frames": 5,
+      "instruction": "Near the top-left edge AS SEEN IN THE CAMERA IMAGE."
+    },
+    {
+      "id": "block_bottom_left_edge",
+      "kind": "block",
+      "position": "bottom_left_edge",
+      "frames": 5,
+      "instruction": "Near the bottom-left edge AS SEEN IN THE CAMERA IMAGE."
+    },
+    {
+      "id": "stack3_near_center",
+      "kind": "stack3",
+      "position": "near_center",
+      "frames": 5,
+      "instruction": "On the camera centreline, close to the camera."
+    },
+    {
+      "id": "stack3_mid_center",
+      "kind": "stack3",
+      "position": "mid_center",
+      "frames": 5,
+      "instruction": "On the camera centreline, near the table centre."
+    },
+    {
+      "id": "stack3_far_center",
+      "kind": "stack3",
+      "position": "far_center",
+      "frames": 5,
+      "instruction": "On the camera centreline, near the far edge."
+    },
+    {
+      "id": "stack3_top_left_edge",
+      "kind": "stack3",
+      "position": "top_left_edge",
+      "frames": 5,
+      "instruction": "Near the top-left edge AS SEEN IN THE CAMERA IMAGE."
+    },
+    {
+      "id": "stack3_bottom_left_edge",
+      "kind": "stack3",
+      "position": "bottom_left_edge",
+      "frames": 5,
+      "instruction": "Near the bottom-left edge AS SEEN IN THE CAMERA IMAGE."
+    }
+  ]
+}

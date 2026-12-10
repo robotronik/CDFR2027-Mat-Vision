@@ -1,0 +1,276 @@
+{
+  "api_host": "0.0.0.0",
+  "api_port": 5000,
+  "aruco": {
+    "dictionary": "DICT_4X4_50",
+    "params": {
+      "adaptiveThreshConstant": 7,
+      "adaptiveThreshWinSizeMax": 23,
+      "adaptiveThreshWinSizeMin": 3,
+      "adaptiveThreshWinSizeStep": 10,
+      "cornerRefinementMaxIterations": 30,
+      "cornerRefinementMethod": "CORNER_REFINE_SUBPIX",
+      "cornerRefinementMinAccuracy": 0.1,
+      "cornerRefinementWinSize": 5,
+      "detectInvertedMarker": false,
+      "errorCorrectionRate": 0.6,
+      "markerBorderBits": 1,
+      "maxErroneousBitsInBorderRate": 0.35,
+      "maxMarkerPerimeterRate": 4.0,
+      "minCornerDistanceRate": 0.05,
+      "minDistanceToBorder": 3,
+      "minMarkerDistanceRate": 0.03,
+      "minMarkerPerimeterRate": 0.02,
+      "minOtsuStdDev": 5.0,
+      "perspectiveRemoveIgnoredMarginPerCell": 0.13,
+      "perspectiveRemovePixelPerCell": 4,
+      "polygonalApproxAccuracyRate": 0.03,
+      "relativeCornerRefinmentWinSize": 0.01,
+      "useAruco3Detection": false
+    }
+  },
+  "block_stream": {
+    "angle_tolerance_deg": 5.0,
+    "boundary_tolerance_mm": 0.5,
+    "enabled": false,
+    "fusion_distance_mm": 15.0,
+    "marker_alignment_confirmed": false,
+    "marker_id": 13,
+    "marker_long_axis": "x",
+    "marker_long_axis_sign": 1,
+    "marker_normal_sign": 1,
+    "match_distance_mm": 15.0,
+    "max_datagram_bytes": 1200,
+    "max_hypotheses": 256,
+    "max_snapshot_age_ms": 250,
+    "team_color": "",
+    "transmit_hz": 30.0,
+    "udp_destination": "",
+    "udp_port": 5001,
+    "zones": [],
+    "zones_confirmed": false
+  },
+  "calibration": {
+    "border_margin_px": 10,
+    "chessboard_cols": 6,
+    "chessboard_rows": 9,
+    "flags": "CALIB_RATIONAL_MODEL",
+    "intrinsics_file": "/home/visiontronik/CDFR2027-Mat-Vision-block-test/data/camera_calibration-height-test-02.json",
+    "max_board_area_ratio": 0.95,
+    "max_capture_seconds": 240.0,
+    "min_board_area_ratio": 0.04,
+    "min_move_ratio": 0.08,
+    "min_sharpness": 60.0,
+    "square_size_mm": 25.8,
+    "target_frames": 20
+  },
+  "camera": {
+    "auto_exposure": true,
+    "auto_white_balance": true,
+    "backend": "v4l2",
+    "buffer_size": 2,
+    "device": "/dev/v4l/by-id/usb-Global_Shutter_Camera_Global_Shutter_Camera_01.00.00-video-index0",
+    "drain_frames": 0,
+    "fourcc": "MJPG",
+    "fps": 90,
+    "height": 1200,
+    "warmup_frames": 5,
+    "width": 1920
+  },
+  "detection": {
+    "draw": false
+  },
+  "objects": [
+    {
+      "angle_offset": 0.0,
+      "id": 1,
+      "label": "blue",
+      "offset": [
+        0.0,
+        0.0
+      ],
+      "size": 70.0
+    },
+    {
+      "angle_offset": 0.0,
+      "id": 2,
+      "label": "blue",
+      "offset": [
+        0.0,
+        0.0
+      ],
+      "size": 70.0
+    },
+    {
+      "angle_offset": 0.0,
+      "id": 3,
+      "label": "blue",
+      "offset": [
+        0.0,
+        0.0
+      ],
+      "size": 70.0
+    },
+    {
+      "angle_offset": 0.0,
+      "id": 4,
+      "label": "blue",
+      "offset": [
+        0.0,
+        0.0
+      ],
+      "size": 70.0
+    },
+    {
+      "angle_offset": 0.0,
+      "id": 5,
+      "label": "blue",
+      "offset": [
+        0.0,
+        0.0
+      ],
+      "size": 70.0
+    },
+    {
+      "angle_offset": 0.0,
+      "id": 6,
+      "label": "yellow",
+      "offset": [
+        0.0,
+        0.0
+      ],
+      "size": 70.0
+    },
+    {
+      "angle_offset": 0.0,
+      "id": 7,
+      "label": "yellow",
+      "offset": [
+        0.0,
+        0.0
+      ],
+      "size": 70.0
+    },
+    {
+      "angle_offset": 0.0,
+      "id": 8,
+      "label": "yellow",
+      "offset": [
+        0.0,
+        0.0
+      ],
+      "size": 70.0
+    },
+    {
+      "angle_offset": 0.0,
+      "id": 9,
+      "label": "yellow",
+      "offset": [
+        0.0,
+        0.0
+      ],
+      "size": 70.0
+    },
+    {
+      "angle_offset": 0.0,
+      "id": 10,
+      "label": "yellow",
+      "offset": [
+        0.0,
+        0.0
+      ],
+      "size": 70.0
+    },
+    {
+      "angle_offset": 0.0,
+      "box": {
+        "height_mm": 110.0,
+        "length_mm": 320.0,
+        "width_mm": 110.0
+      },
+      "id": 13,
+      "label": "element",
+      "offset": [
+        0.0,
+        0.0
+      ],
+      "size": 80.0
+    }
+  ],
+  "preview_max_width": 1280,
+  "preview_quality": 75,
+  "robots": {
+    "hunter": {
+      "enabled": true,
+      "host": "",
+      "name": "Chasseur",
+      "port": 80
+    },
+    "main": {
+      "enabled": true,
+      "host": "192.168.8.108",
+      "name": "Principal",
+      "port": 80
+    },
+    "map_image": "",
+    "our_color": "",
+    "path_window_s": 30.0,
+    "request_timeout_s": 0.8,
+    "swarm": [
+      {
+        "enabled": true,
+        "host": "",
+        "name": "Essaim 1",
+        "port": 80
+      },
+      {
+        "enabled": true,
+        "host": "",
+        "name": "Essaim 2",
+        "port": 80
+      },
+      {
+        "enabled": true,
+        "host": "",
+        "name": "Essaim 3",
+        "port": 80
+      }
+    ]
+  },
+  "table": {
+    "height_mm": 3000.0,
+    "markers": [
+      {
+        "a": 90.0,
+        "id": 20,
+        "size": 100.0,
+        "x": -400.0,
+        "y": -900.0
+      },
+      {
+        "a": 90.0,
+        "id": 21,
+        "size": 100.0,
+        "x": -400.0,
+        "y": 900.0
+      },
+      {
+        "a": 90.0,
+        "id": 22,
+        "size": 100.0,
+        "x": 400.0,
+        "y": -900.0
+      },
+      {
+        "a": 90.0,
+        "id": 23,
+        "size": 100.0,
+        "x": 400.0,
+        "y": 900.0
+      }
+    ],
+    "roi_margin_px": 150,
+    "roi_mode": "table",
+    "width_mm": 2000.0
+  }
+}

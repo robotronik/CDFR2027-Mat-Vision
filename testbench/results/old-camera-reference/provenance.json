@@ -1,0 +1,12 @@
+{
+  "source_dataset_id": "b572d0b6164f45708ca519c5af74f0f3",
+  "source_dataset": "data/heights-01 (360 historical PNGs retained locally, not duplicated in this package)",
+  "opencv_version": "4.11.0",
+  "caveat": "Historical offline replay; different mounting, calibration, scene and OpenCV version from ELP pilot. Not a controlled camera A/B.",
+  "source_files_sha256": {
+    "summary.json": "bdeec18bc3035917dde52a17aa4dd3414b3eaf99ad1ada28d9a901c5e04b03af",
+    "marker-summary.csv": "e2490b7f8959c0dd3a25d2ac3db1bb892743a6cf8f0c33c7ec550acf27bae305",
+    "integrity.json": "0bc66d8df6f227f324ac365e8936febc3635ec9e5c0999e7ea943283cd276368",
+    "results.jsonl": "e62e46702592dbdf302b11e29ec3c8cd4c0096cc4e8e6191c6bc15050e6f82d5"
+  }
+}

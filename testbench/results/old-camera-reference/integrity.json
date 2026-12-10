@@ -1,0 +1,95 @@
+{
+  "scenes": {
+    "001-marker-center": {
+      "files": 20,
+      "matching_saved_hash": 20,
+      "valid_png_structure_and_compression": 20
+    },
+    "002-marker-top": {
+      "files": 20,
+      "matching_saved_hash": 20,
+      "valid_png_structure_and_compression": 20
+    },
+    "003-marker-top": {
+      "files": 20,
+      "matching_saved_hash": 20,
+      "valid_png_structure_and_compression": 20
+    },
+    "004-marker-right": {
+      "files": 20,
+      "matching_saved_hash": 20,
+      "valid_png_structure_and_compression": 20
+    },
+    "005-marker-center": {
+      "files": 20,
+      "matching_saved_hash": 20,
+      "valid_png_structure_and_compression": 20
+    },
+    "006-marker-top": {
+      "files": 20,
+      "matching_saved_hash": 20,
+      "valid_png_structure_and_compression": 20
+    },
+    "007-block-center": {
+      "files": 20,
+      "matching_saved_hash": 20,
+      "valid_png_structure_and_compression": 20
+    },
+    "008-block-top": {
+      "files": 20,
+      "matching_saved_hash": 20,
+      "valid_png_structure_and_compression": 20
+    },
+    "009-block-top": {
+      "files": 20,
+      "matching_saved_hash": 20,
+      "valid_png_structure_and_compression": 20
+    },
+    "010-block-right": {
+      "files": 20,
+      "matching_saved_hash": 20,
+      "valid_png_structure_and_compression": 20
+    },
+    "011-block-center": {
+      "files": 20,
+      "matching_saved_hash": 20,
+      "valid_png_structure_and_compression": 20
+    },
+    "012-block-top": {
+      "files": 20,
+      "matching_saved_hash": 20,
+      "valid_png_structure_and_compression": 20
+    },
+    "013-stack3-center": {
+      "files": 20,
+      "matching_saved_hash": 20,
+      "valid_png_structure_and_compression": 20
+    },
+    "014-stack3-top": {
+      "files": 20,
+      "matching_saved_hash": 20,
+      "valid_png_structure_and_compression": 20
+    },
+    "015-stack3-top": {
+      "files": 20,
+      "matching_saved_hash": 20,
+      "valid_png_structure_and_compression": 20
+    },
+    "016-stack3-right": {
+      "files": 20,
+      "matching_saved_hash": 20,
+      "valid_png_structure_and_compression": 20
+    },
+    "017-stack3-center": {
+      "files": 20,
+      "matching_saved_hash": 20,
+      "valid_png_structure_and_compression": 20
+    },
+    "018-stack3-top": {
+      "files": 20,
+      "matching_saved_hash": 20,
+      "valid_png_structure_and_compression": 20
+    }
+  },
+  "invalid_files": []
+}

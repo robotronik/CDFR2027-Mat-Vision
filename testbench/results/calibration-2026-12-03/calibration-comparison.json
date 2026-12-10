@@ -1,0 +1,332 @@
+{
+  "comparison": {
+    "height-before-01": {
+      "samples": 40,
+      "observations": 635,
+      "calibration": {
+        "calibrated_at": "2026-10-12T10:49:19",
+        "camera_matrix": [
+          [
+            843.1744194475584,
+            0.0,
+            967.2881030843786
+          ],
+          [
+            0.0,
+            844.8867739187243,
+            527.7924209888662
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "dist_coeffs": [
+          0.029209709086410428,
+          0.06540867317154166,
+          0.0014543486349369262,
+          -0.0037932267391538508,
+          0.3036272899323375,
+          -0.05886233143694295,
+          0.13801599379321616,
+          0.32421646512525903,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "fov_x_deg": 97.41,
+        "fov_y_deg": 70.76,
+        "frames": 20,
+        "image_size": [
+          1920,
+          1200
+        ],
+        "rms": 1.3896588419460585,
+        "source": "/home/visiontronik/CDFR2027-Mat-Vision-block-test/data/camera_calibration-global-shutter-1920x1200-1.json"
+      },
+      "fps_mean": 33.165,
+      "table_residual_mean_px": 13.817,
+      "camera_height_mean_mm": 1469.966,
+      "z_min_mm": -373.69,
+      "z_max_mm": 904.25,
+      "negative_count": 166,
+      "within20mm_of_any_expected_height_percent": 33.54330708661417
+    },
+    "height-after-01": {
+      "samples": 40,
+      "observations": 639,
+      "calibration": {
+        "calibrated_at": "2026-10-12T11:49:54",
+        "camera_matrix": [
+          [
+            1492.3072704517083,
+            0.0,
+            978.9174253041314
+          ],
+          [
+            0.0,
+            1505.295179414632,
+            500.432242071221
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "dist_coeffs": [
+          0.514487941401394,
+          0.37044762365586537,
+          0.032586032372653395,
+          0.0008211140762559553,
+          0.13733892967103767,
+          -0.024264679004669276,
+          1.6981633326281687,
+          0.8293213547359861,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "fov_x_deg": 65.51,
+        "fov_y_deg": 43.46,
+        "frames": 20,
+        "image_size": [
+          1920,
+          1200
+        ],
+        "rms": 3.8539318135111684,
+        "source": "/home/visiontronik/CDFR2027-Mat-Vision-block-test/data/camera_calibration-height-test-01.json"
+      },
+      "fps_mean": 32.8625,
+      "table_residual_mean_px": 29.99125,
+      "camera_height_mean_mm": 2536.532,
+      "z_min_mm": -612.78,
+      "z_max_mm": 1297.25,
+      "negative_count": 367,
+      "within20mm_of_any_expected_height_percent": 7.198748043818466
+    },
+    "height-after-02": {
+      "samples": 40,
+      "observations": 610,
+      "calibration": {
+        "calibrated_at": "2026-10-12T12:18:01",
+        "camera_matrix": [
+          [
+            607.0326062982555,
+            0.0,
+            987.177562784147
+          ],
+          [
+            0.0,
+            603.7061186642154,
+            504.62182578340304
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "dist_coeffs": [
+          0.0740016494752565,
+          0.6157799040621481,
+          -0.00013662237317682812,
+          -0.0006584621564189456,
+          0.06563516842002266,
+          0.07720162427963899,
+          0.5890680797023995,
+          0.10514435406855793,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "fov_x_deg": 115.39,
+        "fov_y_deg": 89.65,
+        "frames": 20,
+        "image_size": [
+          1920,
+          1200
+        ],
+        "rms": 0.30239919863244585,
+        "source": "/home/visiontronik/CDFR2027-Mat-Vision-block-test/data/camera_calibration-height-test-02.json"
+      },
+      "fps_mean": 33.95,
+      "table_residual_mean_px": 1.4935,
+      "camera_height_mean_mm": 1135.88625,
+      "z_min_mm": -45.67,
+      "z_max_mm": 345.39,
+      "negative_count": 23,
+      "within20mm_of_any_expected_height_percent": 66.06557377049181
+    }
+  },
+  "latest_groups": [
+    {
+      "group": 1,
+      "x_mean_mm": -941.3765,
+      "y_mean_mm": -753.014,
+      "z_mean_mm": 324.4485,
+      "z_std_mm": 2.9804232501441783,
+      "z_min_mm": 317.54,
+      "z_max_mm": 329.99,
+      "observations": 40,
+      "snapshots_seen": 40,
+      "marker_faces_per_present_snapshot": {
+        "1": 40
+      }
+    },
+    {
+      "group": 2,
+      "x_mean_mm": -948.672,
+      "y_mean_mm": -251.851,
+      "z_mean_mm": 333.391,
+      "z_std_mm": 2.430513114550093,
+      "z_min_mm": 329.73,
+      "z_max_mm": 340.87,
+      "observations": 40,
+      "snapshots_seen": 40,
+      "marker_faces_per_present_snapshot": {
+        "1": 40
+      }
+    },
+    {
+      "group": 3,
+      "x_mean_mm": -949.84525,
+      "y_mean_mm": 247.94725,
+      "z_mean_mm": 341.859,
+      "z_std_mm": 1.9236070284754105,
+      "z_min_mm": 336.57,
+      "z_max_mm": 345.39,
+      "observations": 40,
+      "snapshots_seen": 40,
+      "marker_faces_per_present_snapshot": {
+        "1": 40
+      }
+    },
+    {
+      "group": 4,
+      "x_mean_mm": -962.785,
+      "y_mean_mm": 752.2855,
+      "z_mean_mm": 327.981,
+      "z_std_mm": 3.6041440037823107,
+      "z_min_mm": 321.21,
+      "z_max_mm": 337.09,
+      "observations": 40,
+      "snapshots_seen": 40,
+      "marker_faces_per_present_snapshot": {
+        "1": 40
+      }
+    },
+    {
+      "group": 5,
+      "x_mean_mm": -507.6569230769231,
+      "y_mean_mm": -10.127692307692307,
+      "z_mean_mm": 330.93461538461537,
+      "z_std_mm": 4.774259962067877,
+      "z_min_mm": 314.63,
+      "z_max_mm": 340.83,
+      "observations": 39,
+      "snapshots_seen": 39,
+      "marker_faces_per_present_snapshot": {
+        "1": 39
+      }
+    },
+    {
+      "group": 6,
+      "x_mean_mm": 513.2764864864865,
+      "y_mean_mm": 2.434054054054054,
+      "z_mean_mm": 333.96513513513514,
+      "z_std_mm": 4.196501516947006,
+      "z_min_mm": 322.62,
+      "z_max_mm": 339.97,
+      "observations": 37,
+      "snapshots_seen": 37,
+      "marker_faces_per_present_snapshot": {
+        "1": 37
+      }
+    },
+    {
+      "group": 7,
+      "x_mean_mm": 955.7987804878048,
+      "y_mean_mm": -775.3309756097561,
+      "z_mean_mm": 84.4789024390244,
+      "z_std_mm": 58.775760268471416,
+      "z_min_mm": -0.25,
+      "z_max_mm": 192.09,
+      "observations": 82,
+      "snapshots_seen": 40,
+      "marker_faces_per_present_snapshot": {
+        "2": 38,
+        "3": 2
+      }
+    },
+    {
+      "group": 8,
+      "x_mean_mm": 975.5835042735042,
+      "y_mean_mm": -261.6234188034188,
+      "z_mean_mm": 111.87717948717949,
+      "z_std_mm": 91.89823913983321,
+      "z_min_mm": -45.67,
+      "z_max_mm": 235.49,
+      "observations": 117,
+      "snapshots_seen": 40,
+      "marker_faces_per_present_snapshot": {
+        "3": 37,
+        "2": 3
+      }
+    },
+    {
+      "group": 9,
+      "x_mean_mm": 952.60975,
+      "y_mean_mm": 257.335625,
+      "z_mean_mm": 81.033,
+      "z_std_mm": 59.7918172369765,
+      "z_min_mm": -2.45,
+      "z_max_mm": 159.19,
+      "observations": 80,
+      "snapshots_seen": 40,
+      "marker_faces_per_present_snapshot": {
+        "2": 40
+      }
+    },
+    {
+      "group": 10,
+      "x_mean_mm": 945.9235789473685,
+      "y_mean_mm": 765.7266315789474,
+      "z_mean_mm": 110.05284210526315,
+      "z_std_mm": 64.64295180635106,
+      "z_min_mm": 8.55,
+      "z_max_mm": 189.69,
+      "observations": 95,
+      "snapshots_seen": 40,
+      "marker_faces_per_present_snapshot": {
+        "3": 16,
+        "2": 23,
+        "1": 1
+      }
+    }
+  ],
+  "notes": [
+    "All values are raw marker-centre positions, not block-centre poses.",
+    "XY connected components use a 150 mm linking radius; physical identities are not verified.",
+    "Group height means pool different faces where multiple faces are present.",
+    "Height proximity is to ANY of 55/110/165/220/275/330 mm, not verified per-face accuracy.",
+    "Only local files were analysed; no Panda connection or hardware test performed."
+  ],
+  "configuration_differences": [
+    [
+      ".calibration.intrinsics_file",
+      "/home/visiontronik/CDFR2027-Mat-Vision-block-test/data/camera_calibration-global-shutter-1920x1200-1.json",
+      "/home/visiontronik/CDFR2027-Mat-Vision-block-test/data/camera_calibration-height-test-02.json"
+    ]
+  ]
+}
