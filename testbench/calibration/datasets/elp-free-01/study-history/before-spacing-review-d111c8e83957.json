@@ -1,0 +1,1216 @@
+{
+  "format": "mast.checkerboard-study/1",
+  "study_id": "d655a7479e014c88a85365ca1f372b1e",
+  "protocol": {
+    "cols": 6,
+    "rows": 9,
+    "square_size_mm": 25.8,
+    "min_square_spacing_px": 8.0,
+    "detector": "OpenCV SB: NORMALIZE_IMAGE|EXHAUSTIVE|ACCURACY",
+    "duplicate_corner_distance_px": 1.5,
+    "plan": [],
+    "capture_mode": "free"
+  },
+  "config": {
+    "api_host": "0.0.0.0",
+    "api_port": 5000,
+    "aruco": {
+      "dictionary": "DICT_4X4_50",
+      "params": {
+        "adaptiveThreshConstant": 7,
+        "adaptiveThreshWinSizeMax": 23,
+        "adaptiveThreshWinSizeMin": 3,
+        "adaptiveThreshWinSizeStep": 10,
+        "cornerRefinementMaxIterations": 30,
+        "cornerRefinementMethod": "CORNER_REFINE_SUBPIX",
+        "cornerRefinementMinAccuracy": 0.1,
+        "cornerRefinementWinSize": 5,
+        "detectInvertedMarker": false,
+        "errorCorrectionRate": 0.6,
+        "markerBorderBits": 1,
+        "maxErroneousBitsInBorderRate": 0.35,
+        "maxMarkerPerimeterRate": 4.0,
+        "minCornerDistanceRate": 0.05,
+        "minDistanceToBorder": 3,
+        "minMarkerDistanceRate": 0.03,
+        "minMarkerPerimeterRate": 0.02,
+        "minOtsuStdDev": 5.0,
+        "perspectiveRemoveIgnoredMarginPerCell": 0.13,
+        "perspectiveRemovePixelPerCell": 4,
+        "polygonalApproxAccuracyRate": 0.03,
+        "relativeCornerRefinmentWinSize": 0.01,
+        "useAruco3Detection": false
+      }
+    },
+    "block_stream": {
+      "angle_tolerance_deg": 5.0,
+      "boundary_tolerance_mm": 0.5,
+      "enabled": false,
+      "fusion_distance_mm": 15.0,
+      "marker_alignment_confirmed": false,
+      "marker_id": 13,
+      "marker_long_axis": "x",
+      "marker_long_axis_sign": 1,
+      "marker_normal_sign": 1,
+      "match_distance_mm": 15.0,
+      "max_datagram_bytes": 1200,
+      "max_hypotheses": 256,
+      "max_snapshot_age_ms": 250,
+      "team_color": "",
+      "transmit_hz": 30.0,
+      "udp_destination": "",
+      "udp_port": 5001,
+      "zones": [],
+      "zones_confirmed": false
+    },
+    "calibration": {
+      "border_margin_px": 10,
+      "chessboard_cols": 6,
+      "chessboard_rows": 9,
+      "flags": "CALIB_RATIONAL_MODEL",
+      "intrinsics_file": "/home/visiontronik/CDFR2027-Mat-Vision-block-test/data/camera_calibration-height-test-02.json",
+      "max_board_area_ratio": 0.95,
+      "max_capture_seconds": 240.0,
+      "min_board_area_ratio": 0.04,
+      "min_move_ratio": 0.08,
+      "min_sharpness": 60.0,
+      "square_size_mm": 25.8,
+      "target_frames": 20
+    },
+    "camera": {
+      "auto_exposure": true,
+      "auto_white_balance": true,
+      "backend": "v4l2",
+      "buffer_size": 2,
+      "device": "/dev/v4l/by-id/usb-Global_Shutter_Camera_Global_Shutter_Camera_01.00.00-video-index0",
+      "drain_frames": 0,
+      "fourcc": "MJPG",
+      "fps": 90,
+      "height": 1200,
+      "warmup_frames": 5,
+      "width": 1920
+    },
+    "detection": {
+      "draw": false
+    },
+    "objects": [
+      {
+        "angle_offset": 0.0,
+        "id": 1,
+        "label": "blue",
+        "offset": [
+          0.0,
+          0.0
+        ],
+        "size": 70.0
+      },
+      {
+        "angle_offset": 0.0,
+        "id": 2,
+        "label": "blue",
+        "offset": [
+          0.0,
+          0.0
+        ],
+        "size": 70.0
+      },
+      {
+        "angle_offset": 0.0,
+        "id": 3,
+        "label": "blue",
+        "offset": [
+          0.0,
+          0.0
+        ],
+        "size": 70.0
+      },
+      {
+        "angle_offset": 0.0,
+        "id": 4,
+        "label": "blue",
+        "offset": [
+          0.0,
+          0.0
+        ],
+        "size": 70.0
+      },
+      {
+        "angle_offset": 0.0,
+        "id": 5,
+        "label": "blue",
+        "offset": [
+          0.0,
+          0.0
+        ],
+        "size": 70.0
+      },
+      {
+        "angle_offset": 0.0,
+        "id": 6,
+        "label": "yellow",
+        "offset": [
+          0.0,
+          0.0
+        ],
+        "size": 70.0
+      },
+      {
+        "angle_offset": 0.0,
+        "id": 7,
+        "label": "yellow",
+        "offset": [
+          0.0,
+          0.0
+        ],
+        "size": 70.0
+      },
+      {
+        "angle_offset": 0.0,
+        "id": 8,
+        "label": "yellow",
+        "offset": [
+          0.0,
+          0.0
+        ],
+        "size": 70.0
+      },
+      {
+        "angle_offset": 0.0,
+        "id": 9,
+        "label": "yellow",
+        "offset": [
+          0.0,
+          0.0
+        ],
+        "size": 70.0
+      },
+      {
+        "angle_offset": 0.0,
+        "id": 10,
+        "label": "yellow",
+        "offset": [
+          0.0,
+          0.0
+        ],
+        "size": 70.0
+      },
+      {
+        "angle_offset": 0.0,
+        "box": {
+          "height_mm": 110.0,
+          "length_mm": 320.0,
+          "width_mm": 110.0
+        },
+        "id": 13,
+        "label": "element",
+        "offset": [
+          0.0,
+          0.0
+        ],
+        "size": 80.0
+      }
+    ],
+    "preview_max_width": 1280,
+    "preview_quality": 75,
+    "robots": {
+      "hunter": {
+        "enabled": true,
+        "host": "",
+        "name": "Chasseur",
+        "port": 80
+      },
+      "main": {
+        "enabled": true,
+        "host": "192.168.8.108",
+        "name": "Principal",
+        "port": 80
+      },
+      "map_image": "",
+      "our_color": "",
+      "path_window_s": 30.0,
+      "request_timeout_s": 0.8,
+      "swarm": [
+        {
+          "enabled": true,
+          "host": "",
+          "name": "Essaim 1",
+          "port": 80
+        },
+        {
+          "enabled": true,
+          "host": "",
+          "name": "Essaim 2",
+          "port": 80
+        },
+        {
+          "enabled": true,
+          "host": "",
+          "name": "Essaim 3",
+          "port": 80
+        }
+      ]
+    },
+    "table": {
+      "height_mm": 3000.0,
+      "markers": [
+        {
+          "a": 90.0,
+          "id": 20,
+          "size": 100.0,
+          "x": -400.0,
+          "y": -900.0
+        },
+        {
+          "a": 90.0,
+          "id": 21,
+          "size": 100.0,
+          "x": -400.0,
+          "y": 900.0
+        },
+        {
+          "a": 90.0,
+          "id": 22,
+          "size": 100.0,
+          "x": 400.0,
+          "y": -900.0
+        },
+        {
+          "a": 90.0,
+          "id": 23,
+          "size": 100.0,
+          "x": 400.0,
+          "y": 900.0
+        }
+      ],
+      "roi_margin_px": 150,
+      "roi_mode": "table",
+      "width_mm": 2000.0
+    }
+  },
+  "initial_status": {
+    "block_stream": {
+      "enabled": false,
+      "last_datagram_bytes": 0,
+      "last_error": "",
+      "overflow_packets": 0,
+      "packet_sequence": 0,
+      "packets_sent": 0,
+      "ready_errors": [
+        "block stream is disabled",
+        "marker alignment has not been confirmed",
+        "zone geometry has not been confirmed",
+        "configure quarry, blue_base and yellow_base polygons",
+        "select blue or yellow team_color",
+        "UDP destination is not configured"
+      ],
+      "replaced_pending_snapshots": 0,
+      "running": false,
+      "send_errors": 0,
+      "session": "0",
+      "team_color": ""
+    },
+    "camera": {
+      "device": "/dev/v4l/by-id/usb-Global_Shutter_Camera_Global_Shutter_Camera_01.00.00-video-index0",
+      "fourcc": "MJPG",
+      "fps": 90.0,
+      "height": 1200,
+      "opened": true,
+      "requested": {
+        "fourcc": "MJPG",
+        "fps": 90,
+        "height": 1200,
+        "width": 1920
+      },
+      "threaded_capture": {
+        "capture_failures": 0,
+        "captured": 15709,
+        "consumer_wait_mean_ms": 17.02325963205818,
+        "decoded_queue_max_ms": 2.636505000060424,
+        "decoded_queue_mean_ms": 0.06737542173214145,
+        "delivered": 15709,
+        "enabled": true,
+        "last_delivered_sequence": 15709,
+        "last_error": "",
+        "overwritten_waiting_frames": 0,
+        "producer_read_mean_ms": 16.977748311670158,
+        "waiting_capacity": 1,
+        "waiting_frame": false
+      },
+      "width": 1920
+    },
+    "error": "",
+    "intrinsics": {
+      "calibrated_at": "2026-10-12T12:18:01",
+      "camera_matrix": [
+        [
+          607.0326062982555,
+          0.0,
+          987.177562784147
+        ],
+        [
+          0.0,
+          603.7061186642154,
+          504.62182578340304
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "dist_coeffs": [
+        0.0740016494752565,
+        0.6157799040621481,
+        -0.00013662237317682812,
+        -0.0006584621564189456,
+        0.06563516842002266,
+        0.07720162427963899,
+        0.5890680797023995,
+        0.10514435406855793,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "fov_x_deg": 115.39,
+      "fov_y_deg": 89.65,
+      "frames": 20,
+      "image_size": [
+        1920,
+        1200
+      ],
+      "rms": 0.30239919863244585,
+      "source": "/home/visiontronik/CDFR2027-Mat-Vision-block-test/data/camera_calibration-height-test-02.json"
+    },
+    "intrinsics_warning": "",
+    "mode": "idle",
+    "objects_count": 0,
+    "running": true,
+    "stats": {
+      "aruco_ms": 0.0,
+      "detections": 0,
+      "failed": 0,
+      "fps": 58.7,
+      "frames": 15709,
+      "last_frame_ts": 1791792859.1286597,
+      "last_proc_ms": 0.0,
+      "proc_ms": 0.0,
+      "proc_ms_max": 1.65
+    },
+    "table": {
+      "inliers": 0,
+      "ok": false,
+      "points": 0,
+      "reason": "",
+      "residual_px": 0.0,
+      "used_ids": []
+    },
+    "uptime_s": 267.6
+  },
+  "observed_optics": {
+    "device": "/dev/v4l/by-id/usb-Global_Shutter_Camera_Global_Shutter_Camera_01.00.00-video-index0",
+    "focus_auto": 1,
+    "focus_absolute": 425,
+    "zoom_absolute": null
+  },
+  "capture_signature": "727c550f93e72035c7eda5702d9f3d1cf08a3ba9f8f441c5ab628718ed14e14e",
+  "image_size": [
+    1920,
+    1200
+  ],
+  "views": [],
+  "attempts": [
+    {
+      "number": 1,
+      "intended_view": {
+        "id": "photo-0001",
+        "zone": "unlabelled",
+        "depth_band": "unlabelled",
+        "tilt": "unlabelled",
+        "split": "fit"
+      },
+      "status": "rejected",
+      "file": "frames/attempt-0001.png",
+      "inspection": {
+        "accepted": false,
+        "corners": [],
+        "detector": "findChessboardCornersSB: NORMALIZE_IMAGE|EXHAUSTIVE|ACCURACY",
+        "found": false,
+        "height": 1200,
+        "opencv_version": "4.15.0-dev",
+        "reason": "checkerboard_not_detected",
+        "width": 1920
+      },
+      "sha256": "a50dc01b3bb71a4035fd47e66336ddeaf757dd0d33767618a849695aa5682e03",
+      "reason": "checkerboard_not_detected"
+    },
+    {
+      "number": 2,
+      "intended_view": {
+        "id": "photo-0002",
+        "zone": "unlabelled",
+        "depth_band": "unlabelled",
+        "tilt": "unlabelled",
+        "split": "fit"
+      },
+      "status": "rejected",
+      "file": "frames/attempt-0002.png",
+      "inspection": {
+        "accepted": false,
+        "area_ratio": 0.0009583333333333333,
+        "centre_normalized": [
+          0.7074403974745009,
+          0.2166473051942425
+        ],
+        "corners": [
+          [
+            1383.61083984375,
+            244.55535888671875
+          ],
+          [
+            1385.3658447265625,
+            250.44725036621094
+          ],
+          [
+            1387.3095703125,
+            256.5396423339844
+          ],
+          [
+            1389.157470703125,
+            262.6836242675781
+          ],
+          [
+            1391.2689208984375,
+            269.09686279296875
+          ],
+          [
+            1392.941650390625,
+            275.23699951171875
+          ],
+          [
+            1375.95751953125,
+            244.2932891845703
+          ],
+          [
+            1378.0386962890625,
+            250.54563903808594
+          ],
+          [
+            1379.879638671875,
+            256.5452880859375
+          ],
+          [
+            1381.7921142578125,
+            262.88836669921875
+          ],
+          [
+            1383.5538330078125,
+            269.24652099609375
+          ],
+          [
+            1385.2645263671875,
+            275.42431640625
+          ],
+          [
+            1368.8270263671875,
+            244.49928283691406
+          ],
+          [
+            1370.5987548828125,
+            250.52182006835938
+          ],
+          [
+            1372.2542724609375,
+            256.54193115234375
+          ],
+          [
+            1373.99658203125,
+            263.02044677734375
+          ],
+          [
+            1376.0753173828125,
+            269.4884338378906
+          ],
+          [
+            1377.87353515625,
+            275.4779968261719
+          ],
+          [
+            1361.271484375,
+            244.35531616210938
+          ],
+          [
+            1363.2117919921875,
+            250.58694458007812
+          ],
+          [
+            1364.8800048828125,
+            256.5875549316406
+          ],
+          [
+            1366.570068359375,
+            263.1026916503906
+          ],
+          [
+            1368.421142578125,
+            269.35076904296875
+          ],
+          [
+            1370.27734375,
+            275.5292663574219
+          ],
+          [
+            1354.009033203125,
+            244.47987365722656
+          ],
+          [
+            1355.7562255859375,
+            250.55426025390625
+          ],
+          [
+            1357.50390625,
+            256.69195556640625
+          ],
+          [
+            1359.05322265625,
+            263.15545654296875
+          ],
+          [
+            1360.7945556640625,
+            269.48974609375
+          ],
+          [
+            1362.7547607421875,
+            275.680419921875
+          ],
+          [
+            1346.4613037109375,
+            244.35391235351562
+          ],
+          [
+            1348.1619873046875,
+            250.5056915283203
+          ],
+          [
+            1349.9140625,
+            256.7536315917969
+          ],
+          [
+            1351.8370361328125,
+            263.407958984375
+          ],
+          [
+            1353.308349609375,
+            269.4261474609375
+          ],
+          [
+            1355.3333740234375,
+            275.68841552734375
+          ],
+          [
+            1339.1484375,
+            244.54443359375
+          ],
+          [
+            1340.7059326171875,
+            250.61524963378906
+          ],
+          [
+            1342.264892578125,
+            256.8392639160156
+          ],
+          [
+            1344.0098876953125,
+            263.13714599609375
+          ],
+          [
+            1345.904541015625,
+            269.5340576171875
+          ],
+          [
+            1347.548828125,
+            275.85321044921875
+          ],
+          [
+            1331.75048828125,
+            244.46131896972656
+          ],
+          [
+            1333.2825927734375,
+            250.57518005371094
+          ],
+          [
+            1334.87890625,
+            257.0769348144531
+          ],
+          [
+            1336.580078125,
+            263.45172119140625
+          ],
+          [
+            1338.3663330078125,
+            269.4169006347656
+          ],
+          [
+            1340.0111083984375,
+            275.88720703125
+          ],
+          [
+            1324.12060546875,
+            244.38583374023438
+          ],
+          [
+            1325.8751220703125,
+            250.52914428710938
+          ],
+          [
+            1327.6280517578125,
+            257.104736328125
+          ],
+          [
+            1328.95703125,
+            263.342041015625
+          ],
+          [
+            1330.832275390625,
+            269.5559997558594
+          ],
+          [
+            1332.26953125,
+            275.6819152832031
+          ]
+        ],
+        "detector": "findChessboardCornersSB: NORMALIZE_IMAGE|EXHAUSTIVE|ACCURACY",
+        "found": true,
+        "height": 1200,
+        "minimum_square_spacing_px": 6.147717246654107,
+        "opencv_version": "4.15.0-dev",
+        "reason": "corners_too_small_use_larger_board_or_move_closer",
+        "sharpness_laplacian_variance": 19763.778222266523,
+        "square_spacing_px": {
+          "max": 7.831831991129566,
+          "mean": 7.006435654041316,
+          "n": 93,
+          "p95": 7.71653929801638,
+          "rms": 7.027060846393038
+        },
+        "width": 1920
+      },
+      "sha256": "4275897a4c382c8d1d769d0460980802c739ce367a19c66e0766bcbad286e08b",
+      "reason": "corners_too_small_use_larger_board_or_move_closer"
+    },
+    {
+      "number": 3,
+      "intended_view": {
+        "id": "photo-0003",
+        "zone": "unlabelled",
+        "depth_band": "unlabelled",
+        "tilt": "unlabelled",
+        "split": "fit"
+      },
+      "status": "rejected",
+      "file": "frames/attempt-0003.png",
+      "inspection": {
+        "accepted": false,
+        "area_ratio": 0.0007921006944444444,
+        "centre_normalized": [
+          0.670557689666748,
+          0.23561171166690778
+        ],
+        "corners": [
+          [
+            1312.108154296875,
+            272.8308410644531
+          ],
+          [
+            1314.5728759765625,
+            277.1954345703125
+          ],
+          [
+            1316.7581787109375,
+            281.3040466308594
+          ],
+          [
+            1319.2354736328125,
+            285.525634765625
+          ],
+          [
+            1321.9144287109375,
+            290.318359375
+          ],
+          [
+            1324.2313232421875,
+            294.6091003417969
+          ],
+          [
+            1304.585693359375,
+            272.5470886230469
+          ],
+          [
+            1306.922607421875,
+            276.9281921386719
+          ],
+          [
+            1309.2803955078125,
+            281.26239013671875
+          ],
+          [
+            1311.7083740234375,
+            285.553466796875
+          ],
+          [
+            1314.04248046875,
+            290.0942077636719
+          ],
+          [
+            1316.6226806640625,
+            294.884521484375
+          ],
+          [
+            1297.1287841796875,
+            272.36700439453125
+          ],
+          [
+            1299.357177734375,
+            276.4378967285156
+          ],
+          [
+            1301.447998046875,
+            280.8453063964844
+          ],
+          [
+            1303.9481201171875,
+            285.38238525390625
+          ],
+          [
+            1306.2520751953125,
+            289.8858642578125
+          ],
+          [
+            1308.699951171875,
+            294.430908203125
+          ],
+          [
+            1289.6259765625,
+            272.2729797363281
+          ],
+          [
+            1291.6298828125,
+            276.46533203125
+          ],
+          [
+            1293.896484375,
+            280.5416259765625
+          ],
+          [
+            1296.316162109375,
+            285.241943359375
+          ],
+          [
+            1298.4317626953125,
+            289.39837646484375
+          ],
+          [
+            1301.173583984375,
+            294.5641784667969
+          ],
+          [
+            1282.3291015625,
+            271.91705322265625
+          ],
+          [
+            1284.1968994140625,
+            276.3077087402344
+          ],
+          [
+            1286.22265625,
+            280.58953857421875
+          ],
+          [
+            1288.50341796875,
+            284.9996337890625
+          ],
+          [
+            1290.4697265625,
+            289.44256591796875
+          ],
+          [
+            1292.8212890625,
+            293.889404296875
+          ],
+          [
+            1274.219970703125,
+            271.3340148925781
+          ],
+          [
+            1276.6529541015625,
+            276.01910400390625
+          ],
+          [
+            1278.724609375,
+            280.3326721191406
+          ],
+          [
+            1280.99560546875,
+            284.74627685546875
+          ],
+          [
+            1283.0570068359375,
+            289.2523193359375
+          ],
+          [
+            1285.3145751953125,
+            293.87579345703125
+          ],
+          [
+            1266.942138671875,
+            271.23370361328125
+          ],
+          [
+            1268.6439208984375,
+            275.50653076171875
+          ],
+          [
+            1271.3018798828125,
+            280.1208190917969
+          ],
+          [
+            1273.244140625,
+            284.3783874511719
+          ],
+          [
+            1275.3253173828125,
+            288.8837585449219
+          ],
+          [
+            1277.306884765625,
+            293.3636779785156
+          ],
+          [
+            1259.4620361328125,
+            270.8663330078125
+          ],
+          [
+            1261.4637451171875,
+            275.3868103027344
+          ],
+          [
+            1263.1353759765625,
+            279.46551513671875
+          ],
+          [
+            1265.4705810546875,
+            284.15740966796875
+          ],
+          [
+            1267.624755859375,
+            288.48016357421875
+          ],
+          [
+            1269.575439453125,
+            293.2400207519531
+          ],
+          [
+            1252.03759765625,
+            270.56671142578125
+          ],
+          [
+            1254.0301513671875,
+            275.07440185546875
+          ],
+          [
+            1255.878173828125,
+            279.3869323730469
+          ],
+          [
+            1257.5595703125,
+            283.5870056152344
+          ],
+          [
+            1259.1156005859375,
+            287.62255859375
+          ],
+          [
+            1261.905517578125,
+            292.7250061035156
+          ]
+        ],
+        "detector": "findChessboardCornersSB: NORMALIZE_IMAGE|EXHAUSTIVE|ACCURACY",
+        "found": true,
+        "height": 1200,
+        "minimum_square_spacing_px": 4.325149483458382,
+        "opencv_version": "4.15.0-dev",
+        "reason": "corners_too_small_use_larger_board_or_move_closer",
+        "sharpness_laplacian_variance": 24429.023926740476,
+        "square_spacing_px": {
+          "max": 8.552263429642121,
+          "mean": 6.363470624091842,
+          "n": 93,
+          "p95": 8.025418629415247,
+          "rms": 6.5139747794132665
+        },
+        "width": 1920
+      },
+      "sha256": "63e34e1263d82c0d045fb49e7b0d3ece1d5b2a7bc7a048a3dd7b6e685473e13c",
+      "reason": "corners_too_small_use_larger_board_or_move_closer"
+    },
+    {
+      "number": 4,
+      "intended_view": {
+        "id": "photo-0004",
+        "zone": "unlabelled",
+        "depth_band": "unlabelled",
+        "tilt": "unlabelled",
+        "split": "fit"
+      },
+      "status": "rejected",
+      "file": "frames/attempt-0004.png",
+      "inspection": {
+        "accepted": false,
+        "area_ratio": 0.0012942708333333333,
+        "centre_normalized": [
+          0.6694382337876308,
+          0.2047031937116458
+        ],
+        "corners": [
+          [
+            1307.6346435546875,
+            225.2505340576172
+          ],
+          [
+            1310.10595703125,
+            231.28001403808594
+          ],
+          [
+            1312.692138671875,
+            237.55892944335938
+          ],
+          [
+            1315.448974609375,
+            243.88487243652344
+          ],
+          [
+            1317.9676513671875,
+            250.12953186035156
+          ],
+          [
+            1320.7880859375,
+            256.80487060546875
+          ],
+          [
+            1300.5616455078125,
+            226.3473663330078
+          ],
+          [
+            1303.163330078125,
+            232.73434448242188
+          ],
+          [
+            1305.6800537109375,
+            238.97998046875
+          ],
+          [
+            1308.187255859375,
+            245.14234924316406
+          ],
+          [
+            1310.7916259765625,
+            251.55319213867188
+          ],
+          [
+            1313.406982421875,
+            257.96685791015625
+          ],
+          [
+            1293.4696044921875,
+            227.5130615234375
+          ],
+          [
+            1295.9073486328125,
+            233.84913635253906
+          ],
+          [
+            1298.4332275390625,
+            240.02537536621094
+          ],
+          [
+            1300.994384765625,
+            246.37704467773438
+          ],
+          [
+            1303.690185546875,
+            252.79490661621094
+          ],
+          [
+            1306.0947265625,
+            259.01251220703125
+          ],
+          [
+            1286.2567138671875,
+            228.7539825439453
+          ],
+          [
+            1288.7515869140625,
+            235.0716552734375
+          ],
+          [
+            1291.2606201171875,
+            241.0817413330078
+          ],
+          [
+            1293.950927734375,
+            247.5779266357422
+          ],
+          [
+            1296.1143798828125,
+            253.93490600585938
+          ],
+          [
+            1299.008544921875,
+            260.6055603027344
+          ],
+          [
+            1279.181640625,
+            229.72933959960938
+          ],
+          [
+            1281.7298583984375,
+            236.03594970703125
+          ],
+          [
+            1283.9093017578125,
+            242.37979125976562
+          ],
+          [
+            1286.69384765625,
+            249.03965759277344
+          ],
+          [
+            1289.00732421875,
+            255.3533172607422
+          ],
+          [
+            1291.577880859375,
+            261.6773681640625
+          ],
+          [
+            1272.04736328125,
+            230.97740173339844
+          ],
+          [
+            1274.4005126953125,
+            237.29786682128906
+          ],
+          [
+            1276.8084716796875,
+            243.70587158203125
+          ],
+          [
+            1279.4169921875,
+            250.05548095703125
+          ],
+          [
+            1281.906005859375,
+            256.27227783203125
+          ],
+          [
+            1284.2950439453125,
+            262.95001220703125
+          ],
+          [
+            1264.729736328125,
+            231.99485778808594
+          ],
+          [
+            1267.2470703125,
+            238.311767578125
+          ],
+          [
+            1269.73974609375,
+            244.7483673095703
+          ],
+          [
+            1272.1103515625,
+            251.00038146972656
+          ],
+          [
+            1274.51953125,
+            257.5249938964844
+          ],
+          [
+            1276.9864501953125,
+            263.9340515136719
+          ],
+          [
+            1257.7344970703125,
+            233.0369873046875
+          ],
+          [
+            1260.0440673828125,
+            239.60879516601562
+          ],
+          [
+            1262.0999755859375,
+            245.94151306152344
+          ],
+          [
+            1264.90185546875,
+            252.58587646484375
+          ],
+          [
+            1267.2796630859375,
+            258.9383544921875
+          ],
+          [
+            1269.6898193359375,
+            265.3724365234375
+          ],
+          [
+            1250.4906005859375,
+            234.29864501953125
+          ],
+          [
+            1252.9276123046875,
+            240.79541015625
+          ],
+          [
+            1255.307861328125,
+            247.10430908203125
+          ],
+          [
+            1257.673828125,
+            253.62550354003906
+          ],
+          [
+            1260.0914306640625,
+            259.8768615722656
+          ],
+          [
+            1262.4471435546875,
+            266.36285400390625
+          ]
+        ],
+        "detector": "findChessboardCornersSB: NORMALIZE_IMAGE|EXHAUSTIVE|ACCURACY",
+        "found": true,
+        "height": 1200,
+        "minimum_square_spacing_px": 6.512786044222941,
+        "opencv_version": "4.15.0-dev",
+        "reason": "corners_too_small_use_larger_board_or_move_closer",
+        "sharpness_laplacian_variance": 18169.995411323293,
+        "square_spacing_px": {
+          "max": 7.732379336106413,
+          "mean": 7.080789984592672,
+          "n": 93,
+          "p95": 7.472008003517304,
+          "rms": 7.086281157259362
+        },
+        "width": 1920
+      },
+      "sha256": "4e6bf8cd0a045019600d4ce8a40c13c45fccdc9e07c77ab1916e4483d22e0425",
+      "reason": "corners_too_small_use_larger_board_or_move_closer"
+    }
+  ],
+  "note": "Image zones/depth bands/tilts are operator instructions, not measured physical poses. Existing intrinsics are not used to fit this study."
+}

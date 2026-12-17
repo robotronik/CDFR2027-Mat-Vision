@@ -1,0 +1,4 @@
+# Preserve recorded pixels as regular Git binaries.
+datasets/**/*.png binary -filter
+results/**/*.png binary -filter
+results/**/*.jpg binary -filter

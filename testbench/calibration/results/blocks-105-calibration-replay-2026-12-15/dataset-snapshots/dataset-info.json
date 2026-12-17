@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "dataset_id": "da6bbc06f4ef4f7bbacc4c76098be12a",
+  "plan_name": "Seven positions, three scene types (right edges appended)",
+  "planned_scenes": 21,
+  "planned_images": 105,
+  "complete_scenes": 21,
+  "complete_images": 105,
+  "incomplete_attempts": 0,
+  "image_size": [
+    1920,
+    1200
+  ],
+  "snapshots_sha256": {
+    "session.json": "e99df56ee2eac30b11b402e35e752364611f96d1eaf0c129bcb8d61d5638a552",
+    "config.json": "44ffb61f8b89e330360659de762076a45ae01be42b0e150c3482cb723a75454d",
+    "intrinsics.json": "bc932dac4d1a070d6f3266ad7ea92da301cabb343eb4ec2dab827878b3aefc7c",
+    "initial-status.json": "41aaa256e22b4236a0be2cd3e07e479ea0aac64c38c04fa4b3c26c325374f7d3"
+  },
+  "png_files": 105,
+  "png_bytes": 274634217,
+  "conditions_sha256": "dbba4062f2396e3a93566b8c2eca08a5953b076ef4b3cd34beb54f7dc8c2294a",
+  "clock_note": "Wall-clock values are retained as recorded; they are not a validated capture date.",
+  "source_policy": "Raw images and original capture metadata are preserved; generated analysis belongs outside the dataset."
+}

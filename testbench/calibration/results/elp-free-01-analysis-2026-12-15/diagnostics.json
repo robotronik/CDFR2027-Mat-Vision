@@ -1,0 +1,56 @@
+{
+  "baseline": {
+    "maximum_observed_normalized_radius": 1.743058018755299,
+    "observed_corner_inverse_roundtrip_error_px": {
+      "max": 3.411968959808029e-05,
+      "mean": 3.2046859672677056e-06,
+      "n": 3618,
+      "p95": 1.52587890625e-05,
+      "rms": 8.238735402142224e-06
+    }
+  },
+  "board_depth_from_existing_intrinsics_mm": {
+    "max": 2069.5674019725607,
+    "mean": 1341.8316008338327,
+    "n": 67,
+    "p95": 2056.356939463677,
+    "rms": 1406.2456165719577
+  },
+  "board_tilt_from_existing_intrinsics_degrees": {
+    "max": 78.67878043380992,
+    "mean": 34.327014619479264,
+    "n": 67,
+    "p95": 64.76058082638721,
+    "rms": 37.3486788332621
+  },
+  "fisheye4": {
+    "maximum_observed_normalized_radius": 1.715986532320025,
+    "observed_corner_inverse_roundtrip_error_px": {
+      "max": 3.411968959808029e-05,
+      "mean": 3.147808945003691e-06,
+      "n": 3618,
+      "p95": 1.52587890625e-05,
+      "rms": 8.327353915362017e-06
+    }
+  },
+  "pinhole5": {
+    "maximum_observed_normalized_radius": 1.5931020049850193,
+    "observed_corner_inverse_roundtrip_error_px": {
+      "max": 3.411968959808029e-05,
+      "mean": 3.114947316310488e-06,
+      "n": 3618,
+      "p95": 1.52587890625e-05,
+      "rms": 8.280856374245736e-06
+    }
+  },
+  "rational8": {
+    "maximum_observed_normalized_radius": 1.7160432958416059,
+    "observed_corner_inverse_roundtrip_error_px": {
+      "max": 3.411968959808029e-05,
+      "mean": 3.110964882398845e-06,
+      "n": 3618,
+      "p95": 1.52587890625e-05,
+      "rms": 8.215023948101052e-06
+    }
+  }
+}

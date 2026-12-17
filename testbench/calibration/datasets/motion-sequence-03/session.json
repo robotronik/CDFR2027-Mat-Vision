@@ -1,0 +1,437 @@
+{
+  "format": "mast.motion-sequence/1",
+  "status": "complete",
+  "reported_utc": "2026-10-12T09:37:32.988477+00:00",
+  "camera_clock_note": "Panda calendar clock may be wrong. Timing uses local monotonic clock.",
+  "config": {
+    "api_host": "0.0.0.0",
+    "api_port": 5000,
+    "aruco": {
+      "dictionary": "DICT_4X4_50",
+      "params": {
+        "adaptiveThreshConstant": 7,
+        "adaptiveThreshWinSizeMax": 23,
+        "adaptiveThreshWinSizeMin": 3,
+        "adaptiveThreshWinSizeStep": 10,
+        "cornerRefinementMaxIterations": 30,
+        "cornerRefinementMethod": "CORNER_REFINE_SUBPIX",
+        "cornerRefinementMinAccuracy": 0.1,
+        "cornerRefinementWinSize": 5,
+        "detectInvertedMarker": false,
+        "errorCorrectionRate": 0.6,
+        "markerBorderBits": 1,
+        "maxErroneousBitsInBorderRate": 0.35,
+        "maxMarkerPerimeterRate": 4.0,
+        "minCornerDistanceRate": 0.05,
+        "minDistanceToBorder": 3,
+        "minMarkerDistanceRate": 0.03,
+        "minMarkerPerimeterRate": 0.02,
+        "minOtsuStdDev": 5.0,
+        "perspectiveRemoveIgnoredMarginPerCell": 0.13,
+        "perspectiveRemovePixelPerCell": 4,
+        "polygonalApproxAccuracyRate": 0.03,
+        "relativeCornerRefinmentWinSize": 0.01,
+        "useAruco3Detection": false
+      }
+    },
+    "block_stream": {
+      "angle_tolerance_deg": 5.0,
+      "boundary_tolerance_mm": 0.5,
+      "enabled": false,
+      "fusion_distance_mm": 15.0,
+      "marker_alignment_confirmed": false,
+      "marker_id": 13,
+      "marker_long_axis": "x",
+      "marker_long_axis_sign": 1,
+      "marker_normal_sign": 1,
+      "match_distance_mm": 15.0,
+      "max_datagram_bytes": 1200,
+      "max_hypotheses": 256,
+      "max_snapshot_age_ms": 250,
+      "team_color": "",
+      "transmit_hz": 30.0,
+      "udp_destination": "",
+      "udp_port": 5001,
+      "zones": [],
+      "zones_confirmed": false
+    },
+    "calibration": {
+      "border_margin_px": 10,
+      "chessboard_cols": 6,
+      "chessboard_rows": 9,
+      "flags": "CALIB_RATIONAL_MODEL",
+      "intrinsics_file": "/home/visiontronik/CDFR2027-Mat-Vision-block-test/data/camera_calibration-height-test-02.json",
+      "max_board_area_ratio": 0.95,
+      "max_capture_seconds": 240.0,
+      "min_board_area_ratio": 0.04,
+      "min_move_ratio": 0.08,
+      "min_sharpness": 60.0,
+      "square_size_mm": 25.8,
+      "target_frames": 20
+    },
+    "camera": {
+      "auto_exposure": true,
+      "auto_white_balance": true,
+      "backend": "v4l2",
+      "buffer_size": 2,
+      "device": "/dev/v4l/by-id/usb-Global_Shutter_Camera_Global_Shutter_Camera_01.00.00-video-index0",
+      "drain_frames": 0,
+      "fourcc": "MJPG",
+      "fps": 90,
+      "height": 1200,
+      "warmup_frames": 5,
+      "width": 1920
+    },
+    "detection": {
+      "draw": false
+    },
+    "objects": [
+      {
+        "angle_offset": 0.0,
+        "id": 1,
+        "label": "blue",
+        "offset": [
+          0.0,
+          0.0
+        ],
+        "size": 70.0
+      },
+      {
+        "angle_offset": 0.0,
+        "id": 2,
+        "label": "blue",
+        "offset": [
+          0.0,
+          0.0
+        ],
+        "size": 70.0
+      },
+      {
+        "angle_offset": 0.0,
+        "id": 3,
+        "label": "blue",
+        "offset": [
+          0.0,
+          0.0
+        ],
+        "size": 70.0
+      },
+      {
+        "angle_offset": 0.0,
+        "id": 4,
+        "label": "blue",
+        "offset": [
+          0.0,
+          0.0
+        ],
+        "size": 70.0
+      },
+      {
+        "angle_offset": 0.0,
+        "id": 5,
+        "label": "blue",
+        "offset": [
+          0.0,
+          0.0
+        ],
+        "size": 70.0
+      },
+      {
+        "angle_offset": 0.0,
+        "id": 6,
+        "label": "yellow",
+        "offset": [
+          0.0,
+          0.0
+        ],
+        "size": 70.0
+      },
+      {
+        "angle_offset": 0.0,
+        "id": 7,
+        "label": "yellow",
+        "offset": [
+          0.0,
+          0.0
+        ],
+        "size": 70.0
+      },
+      {
+        "angle_offset": 0.0,
+        "id": 8,
+        "label": "yellow",
+        "offset": [
+          0.0,
+          0.0
+        ],
+        "size": 70.0
+      },
+      {
+        "angle_offset": 0.0,
+        "id": 9,
+        "label": "yellow",
+        "offset": [
+          0.0,
+          0.0
+        ],
+        "size": 70.0
+      },
+      {
+        "angle_offset": 0.0,
+        "id": 10,
+        "label": "yellow",
+        "offset": [
+          0.0,
+          0.0
+        ],
+        "size": 70.0
+      },
+      {
+        "angle_offset": 0.0,
+        "box": {
+          "height_mm": 110.0,
+          "length_mm": 320.0,
+          "width_mm": 110.0
+        },
+        "id": 13,
+        "label": "element",
+        "offset": [
+          0.0,
+          0.0
+        ],
+        "size": 80.0
+      }
+    ],
+    "preview_max_width": 1280,
+    "preview_quality": 75,
+    "robots": {
+      "hunter": {
+        "enabled": true,
+        "host": "",
+        "name": "Chasseur",
+        "port": 80
+      },
+      "main": {
+        "enabled": true,
+        "host": "192.168.8.108",
+        "name": "Principal",
+        "port": 80
+      },
+      "map_image": "",
+      "our_color": "",
+      "path_window_s": 30.0,
+      "request_timeout_s": 0.8,
+      "swarm": [
+        {
+          "enabled": true,
+          "host": "",
+          "name": "Essaim 1",
+          "port": 80
+        },
+        {
+          "enabled": true,
+          "host": "",
+          "name": "Essaim 2",
+          "port": 80
+        },
+        {
+          "enabled": true,
+          "host": "",
+          "name": "Essaim 3",
+          "port": 80
+        }
+      ]
+    },
+    "table": {
+      "height_mm": 3000.0,
+      "markers": [
+        {
+          "a": 90.0,
+          "id": 20,
+          "size": 100.0,
+          "x": -400.0,
+          "y": -900.0
+        },
+        {
+          "a": 90.0,
+          "id": 21,
+          "size": 100.0,
+          "x": -400.0,
+          "y": 900.0
+        },
+        {
+          "a": 90.0,
+          "id": 22,
+          "size": 100.0,
+          "x": 400.0,
+          "y": -900.0
+        },
+        {
+          "a": 90.0,
+          "id": 23,
+          "size": 100.0,
+          "x": 400.0,
+          "y": 900.0
+        }
+      ],
+      "roi_margin_px": 150,
+      "roi_mode": "table",
+      "width_mm": 2000.0
+    }
+  },
+  "initial_status": {
+    "block_stream": {
+      "enabled": false,
+      "last_datagram_bytes": 0,
+      "last_error": "",
+      "overflow_packets": 0,
+      "packet_sequence": 0,
+      "packets_sent": 0,
+      "ready_errors": [
+        "block stream is disabled",
+        "marker alignment has not been confirmed",
+        "zone geometry has not been confirmed",
+        "configure quarry, blue_base and yellow_base polygons",
+        "select blue or yellow team_color",
+        "UDP destination is not configured"
+      ],
+      "replaced_pending_snapshots": 0,
+      "running": false,
+      "send_errors": 0,
+      "session": "0",
+      "team_color": ""
+    },
+    "camera": {
+      "device": "/dev/v4l/by-id/usb-Global_Shutter_Camera_Global_Shutter_Camera_01.00.00-video-index0",
+      "fourcc": "MJPG",
+      "fps": 90.0,
+      "height": 1200,
+      "opened": true,
+      "requested": {
+        "fourcc": "MJPG",
+        "fps": 90,
+        "height": 1200,
+        "width": 1920
+      },
+      "threaded_capture": {
+        "capture_failures": 0,
+        "captured": 18417,
+        "consumer_wait_mean_ms": 17.01094154688324,
+        "decoded_queue_max_ms": 2.9429329996928573,
+        "decoded_queue_mean_ms": 0.07277798077718929,
+        "delivered": 18417,
+        "enabled": true,
+        "last_delivered_sequence": 18417,
+        "last_error": "",
+        "overwritten_waiting_frames": 0,
+        "producer_read_mean_ms": 16.98060954536661,
+        "waiting_capacity": 1,
+        "waiting_frame": false
+      },
+      "width": 1920
+    },
+    "error": "",
+    "intrinsics": {
+      "calibrated_at": "2026-10-12T12:18:01",
+      "camera_matrix": [
+        [
+          607.0326062982555,
+          0.0,
+          987.177562784147
+        ],
+        [
+          0.0,
+          603.7061186642154,
+          504.62182578340304
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "dist_coeffs": [
+        0.0740016494752565,
+        0.6157799040621481,
+        -0.00013662237317682812,
+        -0.0006584621564189456,
+        0.06563516842002266,
+        0.07720162427963899,
+        0.5890680797023995,
+        0.10514435406855793,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "fov_x_deg": 115.39,
+      "fov_y_deg": 89.65,
+      "frames": 20,
+      "image_size": [
+        1920,
+        1200
+      ],
+      "rms": 0.30239919863244585,
+      "source": "/home/visiontronik/CDFR2027-Mat-Vision-block-test/data/camera_calibration-height-test-02.json"
+    },
+    "intrinsics_warning": "",
+    "mode": "idle",
+    "objects_count": 0,
+    "running": true,
+    "stats": {
+      "aruco_ms": 0.0,
+      "detections": 0,
+      "failed": 0,
+      "fps": 58.8,
+      "frames": 18417,
+      "last_frame_ts": 1791797852.962701,
+      "last_proc_ms": 0.01,
+      "proc_ms": 0.0,
+      "proc_ms_max": 0.16
+    },
+    "table": {
+      "inliers": 0,
+      "ok": false,
+      "points": 0,
+      "reason": "",
+      "residual_px": 0.0,
+      "used_ids": []
+    },
+    "uptime_s": 313.7
+  },
+  "initial_optics": {
+    "device": "/dev/v4l/by-id/usb-Global_Shutter_Camera_Global_Shutter_Camera_01.00.00-video-index0",
+    "focus_auto": 1,
+    "focus_absolute": 425,
+    "zoom_absolute": null,
+    "zoom_absolute_read_error": "[Errno 5] Input/output error"
+  },
+  "requested_fps": 5,
+  "durations": {
+    "still_A": 10,
+    "move": 10,
+    "still_B": 10
+  },
+  "protocol": "Keep block still, slide slowly on table while keeping markers visible, release and keep still.",
+  "timing_note": "Snapshot request times bracket server cache-copy time, NOT sensor exposure. Status counters are from separate requests, not exact image IDs. PNG encoding and HTTP can lower sampling rate. Do not infer sensor latency or full-rate filter behaviour.",
+  "optics_policy": "Only VIDIOC_G_CTRL / VIDIOC_QUERYCTRL; no camera controls set.",
+  "phase_note": "Phases are operator cues. Actual movement onset/end must be reviewed from images.",
+  "modifications": "Only new recording files. Existing server mode, controls, calibration and source unchanged.",
+  "frames": 150,
+  "repeated_png_hashes": 0,
+  "elapsed_s": 30.017668200000116,
+  "focus_absolute_observed_counts": {
+    "425": 150
+  },
+  "sampled_interval_mean_ms": 200.12126324160738,
+  "final_optics": {
+    "device": "/dev/v4l/by-id/usb-Global_Shutter_Camera_Global_Shutter_Camera_01.00.00-video-index0",
+    "focus_auto": 1,
+    "focus_absolute": 425,
+    "zoom_absolute": null,
+    "zoom_absolute_read_error": "[Errno 5] Input/output error"
+  },
+  "error": null
+}

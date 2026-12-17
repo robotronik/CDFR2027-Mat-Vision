@@ -1,0 +1,17 @@
+{
+  "format": "mast.git-recording/1",
+  "kind": "checkerboard",
+  "study_id": "d655a7479e014c88a85365ca1f372b1e",
+  "image_size": [
+    1920,
+    1200
+  ],
+  "png_count": 120,
+  "usable_views": 100,
+  "fit_views": 80,
+  "validation_views": 20,
+  "rejected_views": 20,
+  "source_manifest_sha256": "cac5b7728756b0f24325b6d001d1534e26f1f26343dfadd7b57e4b6cc37676a1",
+  "raw_png_bytes": 307505359,
+  "original_pixels_and_capture_metadata_preserved": true
+}

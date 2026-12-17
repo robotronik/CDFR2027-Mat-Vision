@@ -1,0 +1,6 @@
+{
+  "device": "/dev/v4l/by-id/usb-Global_Shutter_Camera_Global_Shutter_Camera_01.00.00-video-index0",
+  "focus_auto": 1,
+  "focus_absolute": 425,
+  "zoom_absolute": null
+}

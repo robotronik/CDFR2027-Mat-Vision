@@ -1,0 +1,46 @@
+{
+  "format": "mast.undistortion-preview/1",
+  "input": "/home/gabriel/Robotronik/mast-import/elp-free-01/frames/attempt-0056.png",
+  "models": [
+    {
+      "K": 3,
+      "fisheye_path": false,
+      "name": "existing"
+    },
+    {
+      "K": 3,
+      "fisheye_path": false,
+      "name": "standard5"
+    },
+    {
+      "K": 3,
+      "fisheye_path": false,
+      "name": "rational8"
+    },
+    {
+      "K": 3,
+      "fisheye_path": true,
+      "name": "fisheye4"
+    }
+  ],
+  "note": "Identical output camera matrix, size and viewpoint for every model. Black borders are pixels outside source image. Image correction only; no calibration or production code changed.",
+  "opencv_version": "4.11.0",
+  "output_camera_matrix": [
+    [
+      607.0326062982555,
+      0.0,
+      987.177562784147
+    ],
+    [
+      0.0,
+      603.7061186642154,
+      504.62182578340304
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "results": "/home/gabriel/Robotronik/Mat-Vision/fidgeting/testbench/calibration/results/elp-free-01-analysis-2026-12-15"
+}

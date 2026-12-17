@@ -1,0 +1,12 @@
+cmake_minimum_required(VERSION 3.16)
+project(mast_calibration_block_replay CXX)
+set(CMAKE_CXX_STANDARD 17)
+find_package(OpenCV REQUIRED COMPONENTS core imgproc imgcodecs calib3d objdetect aruco)
+set(MAST_SOURCE /home/gabriel/Robotronik/Mat-Vision/fidgeting)
+add_executable(detect detect.cpp ${MAST_SOURCE}/src/aruco.cpp ${MAST_SOURCE}/src/table.cpp ${MAST_SOURCE}/src/geometry.cpp ${MAST_SOURCE}/src/logger.cpp)
+target_include_directories(detect PRIVATE ${MAST_SOURCE}/include ${MAST_SOURCE}/third_party ${MAST_SOURCE}/testbench/native ${OpenCV_INCLUDE_DIRS})
+target_link_libraries(detect PRIVATE ${OpenCV_LIBS})
+
+add_executable(replay replay.cpp ${MAST_SOURCE}/src/aruco.cpp ${MAST_SOURCE}/src/table.cpp ${MAST_SOURCE}/src/geometry.cpp ${MAST_SOURCE}/src/logger.cpp)
+target_include_directories(replay PRIVATE ${MAST_SOURCE}/include ${MAST_SOURCE}/third_party ${MAST_SOURCE}/testbench/native ${OpenCV_INCLUDE_DIRS})
+target_link_libraries(replay PRIVATE ${OpenCV_LIBS})

@@ -1,0 +1,27 @@
+{
+  "study_id": "d655a7479e014c88a85365ca1f372b1e",
+  "image_size": [
+    1920,
+    1200
+  ],
+  "attempts": 87,
+  "usable_views": 67,
+  "fit_views": 54,
+  "validation_views": 13,
+  "all_attempt_images_sha256_checked": true,
+  "all_attempt_images_png_decoded": true,
+  "calibration_replaced": false,
+  "fit_opencv": "4.11.0",
+  "corner_capture_opencv": "4.15.0-dev",
+  "source_dataset": "/home/gabriel/Robotronik/mast-import/elp-free-01",
+  "small_fit_views_removed": 14,
+  "source_hashes": {
+    "CMakeLists.txt": "8774927387c324511a002d1f11de6069f9f2e43166f158fe2195ff02c174e2e9",
+    "fisheye-seeded-study.cpp": "088f1dfd95c3503cd6d22447a90094b8c5e93da7a7b0f78e2c153d2cb897c21b",
+    "collect.py": "de0e048f74c902943a9d0aa97b7627654944caac6f26109316fd6a4c69b7d01d",
+    "fast-study.cpp": "5d30765c96418d76c05020ee1cad82738bce0b5b0a0a9953d5be4dfe43e8bc5c",
+    "diagnostics.cpp": "c6a10f4a2f19ea2abcd5241287263e937dedf89ef96b3f725aa9404d113e10ad",
+    "standard-study.cpp": "cd5912b6cafec3fb3dcd4aa30999233b8086d636063bbd624e5f38f93f4f3b47",
+    "baseline-evaluator.cpp": "b47292677bd1757cef766b1dbf8d804ecb013bea9f2dcda790fbdf1698f66478"
+  }
+}

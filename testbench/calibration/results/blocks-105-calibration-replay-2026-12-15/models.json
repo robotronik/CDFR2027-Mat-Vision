@@ -1,0 +1,237 @@
+[
+  {
+    "name": "existing",
+    "fisheye": false,
+    "K": [
+      [
+        607.0326062982555,
+        0.0,
+        987.177562784147
+      ],
+      [
+        0.0,
+        603.7061186642154,
+        504.62182578340304
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "D": [
+      0.0740016494752565,
+      0.6157799040621481,
+      -0.00013662237317682812,
+      -0.0006584621564189456,
+      0.06563516842002266,
+      0.07720162427963899,
+      0.5890680797023995,
+      0.10514435406855793,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "source": "/home/gabriel/Robotronik/Mat-Vision/fidgeting/testbench/datasets/five-position-benchmark-01/intrinsics.json",
+    "source_sha256": "bc932dac4d1a070d6f3266ad7ea92da301cabb343eb4ec2dab827878b3aefc7c"
+  },
+  {
+    "name": "standard54",
+    "fisheye": false,
+    "K": [
+      [
+        631.3337217665992,
+        0.0,
+        996.1371796494668
+      ],
+      [
+        0.0,
+        628.9049303912308,
+        499.97539593163765
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "D": [
+      0.027838772515054667,
+      -0.037954356858807055,
+      -0.0004920488162084241,
+      0.0022225603859296105,
+      0.006829927653746265
+    ],
+    "source": "/home/gabriel/Robotronik/Mat-Vision/fidgeting/testbench/calibration/results/elp-free-01-analysis-2026-12-15/all-views/pinhole5.json",
+    "source_sha256": "0a85a686a65f204e777e59b5d1a3ea5c99c6d2f243e9a2266d7e3183d68714ec"
+  },
+  {
+    "name": "rational54",
+    "fisheye": false,
+    "K": [
+      [
+        619.4801772542118,
+        0.0,
+        988.0566631373383
+      ],
+      [
+        0.0,
+        619.0659023373423,
+        498.0982517333581
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "D": [
+      -0.10886436134398855,
+      2.4810996863707446,
+      -0.0012805857406929491,
+      0.0003202370178848238,
+      0.12512556720866033,
+      -0.047796018771033136,
+      2.3239708207371383,
+      0.27710003242929476,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "source": "/home/gabriel/Robotronik/Mat-Vision/fidgeting/testbench/calibration/results/elp-free-01-analysis-2026-12-15/all-views/rational8.json",
+    "source_sha256": "270c89777a781003bc4d6fd2680ab3b71f00a53930bcd7e5f4e8d84d2e3b5a7b"
+  },
+  {
+    "name": "fisheye54",
+    "fisheye": true,
+    "K": [
+      [
+        619.4348087470531,
+        0.0,
+        987.8553819997361
+      ],
+      [
+        0.0,
+        618.821703598997,
+        502.13089980837987
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "D": [
+      0.22694384012869528,
+      0.5410874269924961,
+      -0.5346555502850351,
+      0.2027960812158158
+    ],
+    "source": "/home/gabriel/Robotronik/Mat-Vision/fidgeting/testbench/calibration/results/elp-free-01-analysis-2026-12-15/fisheye-seeded/fisheye4.json",
+    "source_sha256": "e6e3ec539536fe9ccbf8cd424aa3b94dc8e89e0a6997be4145e955e411e1a7fa"
+  },
+  {
+    "name": "standard80",
+    "fisheye": false,
+    "K": [
+      [
+        619.3853491130689,
+        0.0,
+        998.6244766750841
+      ],
+      [
+        0.0,
+        616.6055846284394,
+        497.34468414279536
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "D": [
+      0.02366532052787417,
+      -0.03529209520729231,
+      -0.0017529111067044608,
+      0.0021818906538364725,
+      0.00615821130650257
+    ],
+    "source": "/home/gabriel/Robotronik/Mat-Vision/fidgeting/testbench/calibration/results/elp-free-01-expanded-2026-12-15/standard-rational-warm-start/pinhole5.json",
+    "source_sha256": "030e103298064e421e615d0773c484904e64e5d2199804e95af319904f0d27d2"
+  },
+  {
+    "name": "rational80",
+    "fisheye": false,
+    "K": [
+      [
+        615.2940675000663,
+        0.0,
+        990.0848047428946
+      ],
+      [
+        0.0,
+        613.8160243930427,
+        498.6152345973083
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "D": [
+      0.835780735274201,
+      3.194900834237423,
+      -0.00210835776171571,
+      3.703532878723637e-05,
+      0.2351948300988741,
+      0.9256409538744457,
+      2.9840611680911127,
+      0.4584002169370996,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "source": "/home/gabriel/Robotronik/Mat-Vision/fidgeting/testbench/calibration/results/elp-free-01-expanded-2026-12-15/standard-rational-warm-start/rational8.json",
+    "source_sha256": "8e16ee680dd4c66044077704c72cfea9d12c839ec5a2964f568f7ac872a6fa21"
+  },
+  {
+    "name": "fisheye80",
+    "fisheye": true,
+    "K": [
+      [
+        614.5466129741665,
+        0.0,
+        990.7473669002808
+      ],
+      [
+        0.0,
+        612.7387680167459,
+        505.23120353478066
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "D": [
+      0.22711551961409246,
+      0.5370154461638502,
+      -0.5351478145410992,
+      0.20240869231225228
+    ],
+    "source": "/home/gabriel/Robotronik/Mat-Vision/fidgeting/testbench/calibration/results/elp-free-01-expanded-2026-12-15/fisheye-seeded/fisheye4.json",
+    "source_sha256": "ca8eb8148f55751b696a98ae054511a59fcadfef85a813fdb5839606bfe601bc"
+  }
+]

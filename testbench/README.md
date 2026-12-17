@@ -225,8 +225,22 @@ block/layer. This does not yet fuse detections into persistent block identities.
 No outliers are removed or heights normalized. XY/yaw were not measured, so
 variation is repeatability rather than absolute accuracy. Keep detection rates,
 reference failures, height bias, variation and inconsistent normals visible.
-Next work is to label/replay the 105 images with a consistent OpenCV build, then
-assess whether any method helps across positions without unacceptable misses,
-outliers or processing cost. Five images per scene screen methods but cannot
-establish rare-failure rates. Height snapping, face fusion/tracking, table-pose
-freezing and robot/network integration remain separate decisions.
+The 105 images have now been replayed with seven calibration candidates using
+fixed raw detections and per-model table poses. The [calibration findings](calibration/docs/findings.md)
+show only a small height-error improvement and essentially unchanged jitter.
+Five images per scene cannot establish rare-failure rates. Edge-fit corners,
+constrained pose fitting, temporal filtering, face fusion and live optical-state
+validation remain separate next experiments.
+
+## Calibration and motion study — 15 December 2026
+
+[Calibration study tools and index](calibration/README.md) •
+[Findings and proposal status](calibration/docs/findings.md) •
+[Offline reproduction](calibration/docs/reproduce.md)
+
+The package includes 120 checkerboard PNGs (100 usable views), standard/rational/
+fisheye fits, guarded blocked validation, the 105-image calibration replay, and
+motion sequence 3's 150 full-resolution PNGs with timing/focus metadata. The two
+earlier block datasets remain in datasets/; they are not duplicated. Raw sequence
+1 remains local, and sequence 2 was reported unsuccessful. Filtering has not yet
+been evaluated. Machine-local active calibration and production code are unchanged.

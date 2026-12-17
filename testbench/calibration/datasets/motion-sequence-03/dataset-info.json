@@ -1,0 +1,21 @@
+{
+  "format": "mast.git-recording/1",
+  "kind": "motion",
+  "png_count": 150,
+  "image_size": [
+    1920,
+    1200
+  ],
+  "operator_report": "Sequence 3 is usable. Sequences 1 and 2 remain outside this Git package; operator reported sequence 2 unsuccessful.",
+  "requested_phases": {
+    "still_A": 50,
+    "move": 50,
+    "still_B": 50
+  },
+  "reported_focus": {
+    "425": 150
+  },
+  "source_manifest_sha256": "16a932f7c9138b88c96e63f776bb72d54b31edb8d934403aa48add8cbc2c36d8",
+  "raw_png_bytes": 385699385,
+  "original_pixels_and_capture_metadata_preserved": true
+}

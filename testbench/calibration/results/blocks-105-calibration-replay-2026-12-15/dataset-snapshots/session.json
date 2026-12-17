@@ -1,0 +1,198 @@
+{
+  "schema_version": 1,
+  "dataset_id": "da6bbc06f4ef4f7bbacc4c76098be12a",
+  "reported_latte_wall_time": "2026-10-12T12:06:06.083969+02:00",
+  "optics_policy": "observe_only_no_camera_controls_changed",
+  "conditions_sha256": "dbba4062f2396e3a93566b8c2eca08a5953b076ef4b3cd34beb54f7dc8c2294a",
+  "optics": {
+    "device": "/dev/v4l/by-id/usb-Global_Shutter_Camera_Global_Shutter_Camera_01.00.00-video-index0",
+    "focus_auto": 1,
+    "focus_absolute": 384,
+    "zoom_absolute": null
+  },
+  "block_height_mm": 110,
+  "scene_types": [
+    "marker",
+    "block",
+    "stack3"
+  ],
+  "suggested_positions": [
+    "near_center",
+    "mid_center",
+    "far_center",
+    "top_left_edge",
+    "bottom_left_edge"
+  ],
+  "cases": [
+    {
+      "id": "001-marker-near_center",
+      "kind": "marker",
+      "position": "near_center",
+      "status": "complete",
+      "plan_scene_id": "marker_near_center",
+      "metadata": "001-marker-near_center/case.json"
+    },
+    {
+      "id": "002-marker-mid_center",
+      "kind": "marker",
+      "position": "mid_center",
+      "status": "complete",
+      "plan_scene_id": "marker_mid_center",
+      "metadata": "002-marker-mid_center/case.json"
+    },
+    {
+      "id": "003-marker-far_center",
+      "kind": "marker",
+      "position": "far_center",
+      "status": "complete",
+      "plan_scene_id": "marker_far_center",
+      "metadata": "003-marker-far_center/case.json"
+    },
+    {
+      "id": "004-marker-top_left_edge",
+      "kind": "marker",
+      "position": "top_left_edge",
+      "status": "complete",
+      "plan_scene_id": "marker_top_left_edge",
+      "metadata": "004-marker-top_left_edge/case.json"
+    },
+    {
+      "id": "005-marker-bottom_left_edge",
+      "kind": "marker",
+      "position": "bottom_left_edge",
+      "status": "complete",
+      "plan_scene_id": "marker_bottom_left_edge",
+      "metadata": "005-marker-bottom_left_edge/case.json"
+    },
+    {
+      "id": "006-block-near_center",
+      "kind": "block",
+      "position": "near_center",
+      "status": "complete",
+      "plan_scene_id": "block_near_center",
+      "metadata": "006-block-near_center/case.json"
+    },
+    {
+      "id": "007-block-mid_center",
+      "kind": "block",
+      "position": "mid_center",
+      "status": "complete",
+      "plan_scene_id": "block_mid_center",
+      "metadata": "007-block-mid_center/case.json"
+    },
+    {
+      "id": "008-block-far_center",
+      "kind": "block",
+      "position": "far_center",
+      "status": "complete",
+      "plan_scene_id": "block_far_center",
+      "metadata": "008-block-far_center/case.json"
+    },
+    {
+      "id": "009-block-top_left_edge",
+      "kind": "block",
+      "position": "top_left_edge",
+      "status": "complete",
+      "plan_scene_id": "block_top_left_edge",
+      "metadata": "009-block-top_left_edge/case.json"
+    },
+    {
+      "id": "010-block-bottom_left_edge",
+      "kind": "block",
+      "position": "bottom_left_edge",
+      "status": "complete",
+      "plan_scene_id": "block_bottom_left_edge",
+      "metadata": "010-block-bottom_left_edge/case.json"
+    },
+    {
+      "id": "011-stack3-near_center",
+      "kind": "stack3",
+      "position": "near_center",
+      "status": "complete",
+      "plan_scene_id": "stack3_near_center",
+      "metadata": "011-stack3-near_center/case.json"
+    },
+    {
+      "id": "012-stack3-mid_center",
+      "kind": "stack3",
+      "position": "mid_center",
+      "status": "complete",
+      "plan_scene_id": "stack3_mid_center",
+      "metadata": "012-stack3-mid_center/case.json"
+    },
+    {
+      "id": "013-stack3-far_center",
+      "kind": "stack3",
+      "position": "far_center",
+      "status": "complete",
+      "plan_scene_id": "stack3_far_center",
+      "metadata": "013-stack3-far_center/case.json"
+    },
+    {
+      "id": "014-stack3-top_left_edge",
+      "kind": "stack3",
+      "position": "top_left_edge",
+      "status": "complete",
+      "plan_scene_id": "stack3_top_left_edge",
+      "metadata": "014-stack3-top_left_edge/case.json"
+    },
+    {
+      "id": "015-stack3-bottom_left_edge",
+      "kind": "stack3",
+      "position": "bottom_left_edge",
+      "status": "complete",
+      "plan_scene_id": "stack3_bottom_left_edge",
+      "metadata": "015-stack3-bottom_left_edge/case.json"
+    },
+    {
+      "id": "016-marker-top_right_edge",
+      "kind": "marker",
+      "position": "top_right_edge",
+      "status": "complete",
+      "plan_scene_id": "marker_top_right_edge",
+      "metadata": "016-marker-top_right_edge/case.json"
+    },
+    {
+      "id": "017-marker-bottom_right_edge",
+      "kind": "marker",
+      "position": "bottom_right_edge",
+      "status": "complete",
+      "plan_scene_id": "marker_bottom_right_edge",
+      "metadata": "017-marker-bottom_right_edge/case.json"
+    },
+    {
+      "id": "018-block-top_right_edge",
+      "kind": "block",
+      "position": "top_right_edge",
+      "status": "complete",
+      "plan_scene_id": "block_top_right_edge",
+      "metadata": "018-block-top_right_edge/case.json"
+    },
+    {
+      "id": "019-block-bottom_right_edge",
+      "kind": "block",
+      "position": "bottom_right_edge",
+      "status": "complete",
+      "plan_scene_id": "block_bottom_right_edge",
+      "metadata": "019-block-bottom_right_edge/case.json"
+    },
+    {
+      "id": "020-stack3-top_right_edge",
+      "kind": "stack3",
+      "position": "top_right_edge",
+      "status": "complete",
+      "plan_scene_id": "stack3_top_right_edge",
+      "metadata": "020-stack3-top_right_edge/case.json"
+    },
+    {
+      "id": "021-stack3-bottom_right_edge",
+      "kind": "stack3",
+      "position": "bottom_right_edge",
+      "status": "complete",
+      "plan_scene_id": "stack3_bottom_right_edge",
+      "metadata": "021-stack3-bottom_right_edge/case.json"
+    }
+  ],
+  "purpose": "Offline comparison of identical full-resolution frames. X/Y and yaw truth are unknown; heights and physical counts are labelled.",
+  "plan_sha256": "fcb2b5904768dd5786a0275753492224aa4a7b27f0f2edbc5db96e6667b08a3b"
+}

@@ -1,0 +1,11 @@
+group,model,success,fit_views,fit_rms_px,validation_rms_px,validation_p95_px,validation_max_px,validation_failures,error
+baseline,existing,True,,,0.2643843165430402,0.48095585392067197,1.1413991991852752,0,
+all-views,pinhole5,True,54,0.20616155412519782,0.2500334394199989,0.488360589257334,0.7574052361514491,0,
+all-views,rational8,True,54,0.19183364335226452,0.22879543674107725,0.4450653806368051,0.7749204873867631,0,
+all-views,fisheye4,False,54,,,,,,"OpenCV(4.11.0) /home/gabriel/opencv-build/opencv/modules/calib3d/src/fisheye.cpp:1460: error: (-3:Internal error) CALIB_CHECK_COND - Ill-conditioned matrix for input array 14 in function 'CalibrateExtrinsics'
+"
+fit-spacing-at-least-8px,pinhole5,True,40,0.20101376778811558,0.250407516799114,0.48671099134601736,0.758103295823973,0,
+fit-spacing-at-least-8px,rational8,True,40,0.18195351470911209,0.22928493310348425,0.447823127046818,0.7822646472293904,0,
+fit-spacing-at-least-8px,fisheye4,False,40,,,,,,"OpenCV(4.11.0) /home/gabriel/opencv-build/opencv/modules/calib3d/src/fisheye.cpp:1460: error: (-3:Internal error) CALIB_CHECK_COND - Ill-conditioned matrix for input array 3 in function 'CalibrateExtrinsics'
+"
+fisheye-seeded,fisheye4,True,54,0.19209710258670148,0.2373049798332332,0.45399785652158786,0.767680212929365,0,

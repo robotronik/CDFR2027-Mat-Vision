@@ -1,0 +1,7 @@
+{
+  "deployment": "EXPERIMENTAL ONLY: parameters are nested to prevent loading this as mast intrinsics",
+  "error": "OpenCV(4.11.0) /home/gabriel/opencv-build/opencv/modules/calib3d/src/fisheye.cpp:1460: error: (-3:Internal error) CALIB_CHECK_COND - Ill-conditioned matrix for input array 3 in function 'CalibrateExtrinsics'\n",
+  "fit_views": 40,
+  "model": "fisheye4",
+  "success": false
+}

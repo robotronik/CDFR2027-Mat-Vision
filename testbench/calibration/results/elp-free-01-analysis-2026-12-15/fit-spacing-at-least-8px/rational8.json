@@ -1,0 +1,239 @@
+{
+  "active_distortion_coefficients": 8,
+  "deployment": "EXPERIMENTAL ONLY: parameters are nested to prevent loading this as mast intrinsics",
+  "fit_rms_px": 0.18195351470911209,
+  "fit_views": 40,
+  "model": "rational8",
+  "parameters": {
+    "D": [
+      [
+        0.017463630831280958,
+        2.5225833669384436,
+        -0.0012372113031303403,
+        0.00036942349069199037,
+        0.13764995012877532,
+        0.08215280697826426,
+        2.3621038758885247,
+        0.29693642767556555,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "K": [
+      [
+        617.4945220333198,
+        0.0,
+        988.7746496860418
+      ],
+      [
+        0.0,
+        616.9276155905621,
+        498.33396184939306
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  "success": true,
+  "validation_attempts": 13,
+  "validation_failures": 0,
+  "validation_method": "Intrinsics fitted on fit views only; each validation pose fitted on corners i%3!=0, errors scored on i%3==0 in ORIGINAL image pixels. No failure/outlier silently removed.",
+  "validation_scored_corner_error_px": {
+    "max": 0.7822646472293904,
+    "mean": 0.1935536531242524,
+    "n": 234,
+    "p95": 0.447823127046818,
+    "rms": 0.22928493310348425
+  },
+  "validation_views": [
+    {
+      "depth_band": "unlabelled",
+      "error_px": {
+        "max": 0.3413395956255121,
+        "mean": 0.19671817336881448,
+        "n": 18,
+        "p95": 0.3413395956255121,
+        "rms": 0.21691790180197404
+      },
+      "id": "photo-0008",
+      "scored_corners": 18,
+      "success": true,
+      "zone": "unlabelled"
+    },
+    {
+      "depth_band": "unlabelled",
+      "error_px": {
+        "max": 0.4204418877069572,
+        "mean": 0.16320159917399948,
+        "n": 18,
+        "p95": 0.4204418877069572,
+        "rms": 0.192761398291575
+      },
+      "id": "photo-0019",
+      "scored_corners": 18,
+      "success": true,
+      "zone": "unlabelled"
+    },
+    {
+      "depth_band": "unlabelled",
+      "error_px": {
+        "max": 0.5224695650618332,
+        "mean": 0.21782932310581737,
+        "n": 18,
+        "p95": 0.5224695650618332,
+        "rms": 0.25290850029376233
+      },
+      "id": "photo-0029",
+      "scored_corners": 18,
+      "success": true,
+      "zone": "unlabelled"
+    },
+    {
+      "depth_band": "unlabelled",
+      "error_px": {
+        "max": 0.30416319436329653,
+        "mean": 0.18522161712585478,
+        "n": 18,
+        "p95": 0.30416319436329653,
+        "rms": 0.19976959890970541
+      },
+      "id": "photo-0034",
+      "scored_corners": 18,
+      "success": true,
+      "zone": "unlabelled"
+    },
+    {
+      "depth_band": "unlabelled",
+      "error_px": {
+        "max": 0.34822415461895306,
+        "mean": 0.1869346119882378,
+        "n": 18,
+        "p95": 0.34822415461895306,
+        "rms": 0.21042892923593795
+      },
+      "id": "photo-0040",
+      "scored_corners": 18,
+      "success": true,
+      "zone": "unlabelled"
+    },
+    {
+      "depth_band": "unlabelled",
+      "error_px": {
+        "max": 0.44833349926779587,
+        "mean": 0.16949058054272667,
+        "n": 18,
+        "p95": 0.44833349926779587,
+        "rms": 0.19226129669701542
+      },
+      "id": "photo-0046",
+      "scored_corners": 18,
+      "success": true,
+      "zone": "unlabelled"
+    },
+    {
+      "depth_band": "unlabelled",
+      "error_px": {
+        "max": 0.5324257469176396,
+        "mean": 0.17554225867855006,
+        "n": 18,
+        "p95": 0.5324257469176396,
+        "rms": 0.23752296283414645
+      },
+      "id": "photo-0051",
+      "scored_corners": 18,
+      "success": true,
+      "zone": "unlabelled"
+    },
+    {
+      "depth_band": "unlabelled",
+      "error_px": {
+        "max": 0.511450926749085,
+        "mean": 0.220298130113244,
+        "n": 18,
+        "p95": 0.511450926749085,
+        "rms": 0.2606151210078706
+      },
+      "id": "photo-0056",
+      "scored_corners": 18,
+      "success": true,
+      "zone": "unlabelled"
+    },
+    {
+      "depth_band": "unlabelled",
+      "error_px": {
+        "max": 0.447823127046818,
+        "mean": 0.17081119100468134,
+        "n": 18,
+        "p95": 0.447823127046818,
+        "rms": 0.20351633456987733
+      },
+      "id": "photo-0061",
+      "scored_corners": 18,
+      "success": true,
+      "zone": "unlabelled"
+    },
+    {
+      "depth_band": "unlabelled",
+      "error_px": {
+        "max": 0.24634637619541294,
+        "mean": 0.08851782336156117,
+        "n": 18,
+        "p95": 0.24634637619541294,
+        "rms": 0.10337768792243034
+      },
+      "id": "photo-0067",
+      "scored_corners": 18,
+      "success": true,
+      "zone": "unlabelled"
+    },
+    {
+      "depth_band": "unlabelled",
+      "error_px": {
+        "max": 0.7822646472293904,
+        "mean": 0.28181676915979015,
+        "n": 18,
+        "p95": 0.7822646472293904,
+        "rms": 0.32273173797123844
+      },
+      "id": "photo-0073",
+      "scored_corners": 18,
+      "success": true,
+      "zone": "unlabelled"
+    },
+    {
+      "depth_band": "unlabelled",
+      "error_px": {
+        "max": 0.489374295614562,
+        "mean": 0.2319397241243937,
+        "n": 18,
+        "p95": 0.489374295614562,
+        "rms": 0.26100623594899575
+      },
+      "id": "photo-0080",
+      "scored_corners": 18,
+      "success": true,
+      "zone": "unlabelled"
+    },
+    {
+      "depth_band": "unlabelled",
+      "error_px": {
+        "max": 0.44424065626796333,
+        "mean": 0.2278756888676107,
+        "n": 18,
+        "p95": 0.44424065626796333,
+        "rms": 0.25569825543209607
+      },
+      "id": "photo-0085",
+      "scored_corners": 18,
+      "success": true,
+      "zone": "unlabelled"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "study_id": "d655a7479e014c88a85365ca1f372b1e",
+  "study_sha256": "5ddb6db5fd59d1b67ae9c60633764e9a2e310fce12fcf97b5c04163ed7d84dce",
+  "binary_sha256": "1693b8c97069ab5bbfb4e4a9c1c76468046623e8a37d03a445783209f1ecebd7",
+  "raw_images_verified": 67,
+  "fit_min_spacing_px": 0.0,
+  "excluded_fit_view_ids": [],
+  "validation_view_ids": [
+    "photo-0008",
+    "photo-0019",
+    "photo-0029",
+    "photo-0034",
+    "photo-0040",
+    "photo-0046",
+    "photo-0051",
+    "photo-0056",
+    "photo-0061",
+    "photo-0067",
+    "photo-0073",
+    "photo-0080",
+    "photo-0085"
+  ],
+  "corner_observations_by_image_bin_3x4": [
+    [
+      205,
+      717,
+      995,
+      91
+    ],
+    [
+      275,
+      163,
+      530,
+      439
+    ],
+    [
+      20,
+      48,
+      57,
+      78
+    ]
+  ],
+  "missing_planned_views": [],
+  "exploratory_partial": false,
+  "calibration_replacement": false
+}

@@ -1,0 +1,10 @@
+{
+  "accepted": false,
+  "corners": [],
+  "detector": "findChessboardCornersSB: NORMALIZE_IMAGE|EXHAUSTIVE|ACCURACY",
+  "found": false,
+  "height": 1200,
+  "opencv_version": "4.15.0-dev",
+  "reason": "checkerboard_not_detected",
+  "width": 1920
+}

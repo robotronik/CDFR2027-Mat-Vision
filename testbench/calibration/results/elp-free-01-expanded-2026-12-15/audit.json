@@ -1,0 +1,68 @@
+{
+  "attempts": 120,
+  "usable": 100,
+  "fit": 80,
+  "validation": 20,
+  "new_accepted": 33,
+  "unique_file_hashes": 120,
+  "old_photos_unchanged": true,
+  "old_view_records_unchanged": true,
+  "all_pngs_decoded": true,
+  "study_sha256": "cac5b7728756b0f24325b6d001d1534e26f1f26343dfadd7b57e4b6cc37676a1",
+  "study_id": "d655a7479e014c88a85365ca1f372b1e",
+  "original_validation_ids": [
+    "photo-0008",
+    "photo-0019",
+    "photo-0029",
+    "photo-0034",
+    "photo-0040",
+    "photo-0046",
+    "photo-0051",
+    "photo-0056",
+    "photo-0061",
+    "photo-0067",
+    "photo-0073",
+    "photo-0080",
+    "photo-0085"
+  ],
+  "new_validation_ids": [
+    "photo-0090",
+    "photo-0095",
+    "photo-0100",
+    "photo-0105",
+    "photo-0110",
+    "photo-0115",
+    "photo-0120"
+  ],
+  "corner_bins_3x4": [
+    [
+      205,
+      717,
+      1111,
+      91
+    ],
+    [
+      472,
+      480,
+      1089,
+      645
+    ],
+    [
+      106,
+      242,
+      156,
+      86
+    ]
+  ],
+  "corner_bounds_xy": [
+    [
+      92.59732055664062,
+      1866.647705078125
+    ],
+    [
+      44.9011116027832,
+      991.440185546875
+    ]
+  ],
+  "camera_signature_unchanged": true
+}
