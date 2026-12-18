@@ -1,0 +1,46 @@
+Start testing: Dec 18 10:18 CET
+----------------------------------------------------------
+1/2 Testing: edgefit_synthetic
+1/2 Test: edgefit_synthetic
+Command: "/tmp/mast-edgefit-durable-build/edgefit-self-test"
+Directory: /tmp/mast-edgefit-durable-build
+"edgefit_synthetic" start time: Dec 18 10:18 CET
+Output:
+----------------------------------------------------------
+size 18 angle 0 mean corner error encoded 0.609582 linear 0.067003
+size 18 angle 0.23 mean corner error encoded 0.610707 linear 0.0882314
+size 32 angle 0 mean corner error encoded 0.643155 linear 0.0273969
+size 32 angle 0.23 mean corner error encoded 0.642782 linear 0.00786611
+size 80 angle 0 mean corner error encoded 0.643254 linear 0.0273756
+size 80 angle 0.23 mean corner error encoded 0.642525 linear 0.00567903
+nonzero distortion and lighting gradient mean corner error 0.0158415
+PASS 9 edge-fit checks, OpenCV 4.11.0
+<end of output>
+Test time =   0.12 sec
+----------------------------------------------------------
+Test Passed.
+"edgefit_synthetic" end time: Dec 18 10:18 CET
+"edgefit_synthetic" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/2 Testing: edgefit_reporting
+2/2 Test: edgefit_reporting
+Command: "/usr/bin/python3" "/home/gabriel/Robotronik/Mat-Vision/fidgeting/testbench/edgefit/test_analysis.py"
+Directory: /tmp/mast-edgefit-durable-build
+"edgefit_reporting" start time: Dec 18 10:18 CET
+Output:
+----------------------------------------------------------
+..
+----------------------------------------------------------------------
+Ran 2 tests in 0.001s
+
+OK
+<end of output>
+Test time =   0.10 sec
+----------------------------------------------------------
+Test Passed.
+"edgefit_reporting" end time: Dec 18 10:18 CET
+"edgefit_reporting" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Dec 18 10:18 CET

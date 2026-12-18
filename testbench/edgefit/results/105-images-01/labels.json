@@ -1,0 +1,673 @@
+{
+  "dataset_id": "da6bbc06f4ef4f7bbacc4c76098be12a",
+  "review": "Assistant visual inspection of original first-frame scene and face context crops; identity uses image coordinates, never XYZ; user should review if any scene setup differs from stated flat/stack assumptions.",
+  "association_gate_px": 8,
+  "scenes": {
+    "001-marker-near_center": {
+      "face_1": {
+        "image_centre_px": [
+          250.27450561523438,
+          308.01502990722656
+        ],
+        "face_type": "ignore",
+        "block_level": null,
+        "expected_marker_z_mm": null,
+        "expected_center_z_mm": null
+      },
+      "face_2": {
+        "image_centre_px": [
+          970.1507720947266,
+          818.1036376953125
+        ],
+        "face_type": "bare",
+        "block_level": 0,
+        "expected_marker_z_mm": 0,
+        "expected_center_z_mm": null
+      },
+      "face_3": {
+        "image_centre_px": [
+          272.25,
+          1031.75
+        ],
+        "face_type": "ignore",
+        "block_level": null,
+        "expected_marker_z_mm": null,
+        "expected_center_z_mm": null
+      }
+    },
+    "002-marker-mid_center": {
+      "face_1": {
+        "image_centre_px": [
+          250.33385467529297,
+          307.8099136352539
+        ],
+        "face_type": "ignore",
+        "block_level": null,
+        "expected_marker_z_mm": null,
+        "expected_center_z_mm": null
+      },
+      "face_2": {
+        "image_centre_px": [
+          961.5798950195312,
+          467.8579864501953
+        ],
+        "face_type": "bare",
+        "block_level": 0,
+        "expected_marker_z_mm": 0,
+        "expected_center_z_mm": null
+      },
+      "face_3": {
+        "image_centre_px": [
+          271.792724609375,
+          1031.806884765625
+        ],
+        "face_type": "ignore",
+        "block_level": null,
+        "expected_marker_z_mm": null,
+        "expected_center_z_mm": null
+      }
+    },
+    "003-marker-far_center": {
+      "face_1": {
+        "image_centre_px": [
+          987.2171630859375,
+          262.4879264831543
+        ],
+        "face_type": "bare",
+        "block_level": 0,
+        "expected_marker_z_mm": 0,
+        "expected_center_z_mm": null
+      },
+      "face_2": {
+        "image_centre_px": [
+          250.03250122070312,
+          307.9128952026367
+        ],
+        "face_type": "ignore",
+        "block_level": null,
+        "expected_marker_z_mm": null,
+        "expected_center_z_mm": null
+      },
+      "face_3": {
+        "image_centre_px": [
+          271.9567070007324,
+          1031.5088195800781
+        ],
+        "face_type": "ignore",
+        "block_level": null,
+        "expected_marker_z_mm": null,
+        "expected_center_z_mm": null
+      }
+    },
+    "004-marker-top_left_edge": {
+      "face_1": {
+        "image_centre_px": [
+          581.9626770019531,
+          248.57286071777344
+        ],
+        "face_type": "bare",
+        "block_level": 0,
+        "expected_marker_z_mm": 0,
+        "expected_center_z_mm": null
+      },
+      "face_2": {
+        "image_centre_px": [
+          250.7733383178711,
+          307.74127197265625
+        ],
+        "face_type": "ignore",
+        "block_level": null,
+        "expected_marker_z_mm": null,
+        "expected_center_z_mm": null
+      },
+      "face_3": {
+        "image_centre_px": [
+          271.54172134399414,
+          1031.8822021484375
+        ],
+        "face_type": "ignore",
+        "block_level": null,
+        "expected_marker_z_mm": null,
+        "expected_center_z_mm": null
+      }
+    },
+    "005-marker-bottom_left_edge": {
+      "face_1": {
+        "image_centre_px": [
+          250.5105972290039,
+          308.10594177246094
+        ],
+        "face_type": "ignore",
+        "block_level": null,
+        "expected_marker_z_mm": null,
+        "expected_center_z_mm": null
+      },
+      "face_2": {
+        "image_centre_px": [
+          134.76218795776367,
+          857.8448181152344
+        ],
+        "face_type": "bare",
+        "block_level": 0,
+        "expected_marker_z_mm": 0,
+        "expected_center_z_mm": null
+      },
+      "face_3": {
+        "image_centre_px": [
+          271.4707679748535,
+          1032.8509674072266
+        ],
+        "face_type": "ignore",
+        "block_level": null,
+        "expected_marker_z_mm": null,
+        "expected_center_z_mm": null
+      }
+    },
+    "006-block-near_center": {
+      "face_1": {
+        "image_centre_px": [
+          973.3469390869141,
+          923.1904296875
+        ],
+        "face_type": "top",
+        "block_level": 1,
+        "expected_marker_z_mm": 110,
+        "expected_center_z_mm": 55
+      },
+      "face_2": {
+        "image_centre_px": [
+          271.24395751953125,
+          1032.6743469238281
+        ],
+        "face_type": "ignore",
+        "block_level": null,
+        "expected_marker_z_mm": null,
+        "expected_center_z_mm": null
+      }
+    },
+    "007-block-mid_center": {
+      "face_1": {
+        "image_centre_px": [
+          973.7614440917969,
+          433.9373474121094
+        ],
+        "face_type": "top",
+        "block_level": 1,
+        "expected_marker_z_mm": 110,
+        "expected_center_z_mm": 55
+      },
+      "face_2": {
+        "image_centre_px": [
+          971.9255676269531,
+          466.1761779785156
+        ],
+        "face_type": "side",
+        "block_level": 1,
+        "expected_marker_z_mm": 55,
+        "expected_center_z_mm": 55
+      },
+      "face_3": {
+        "image_centre_px": [
+          271.5668640136719,
+          1032.7142181396484
+        ],
+        "face_type": "ignore",
+        "block_level": null,
+        "expected_marker_z_mm": null,
+        "expected_center_z_mm": null
+      }
+    },
+    "008-block-far_center": {
+      "face_1": {
+        "image_centre_px": [
+          991.0045928955078,
+          230.42464065551758
+        ],
+        "face_type": "top",
+        "block_level": 1,
+        "expected_marker_z_mm": 110,
+        "expected_center_z_mm": 55
+      },
+      "face_2": {
+        "image_centre_px": [
+          990.0786895751953,
+          254.2150001525879
+        ],
+        "face_type": "side",
+        "block_level": 1,
+        "expected_marker_z_mm": 55,
+        "expected_center_z_mm": 55
+      },
+      "face_3": {
+        "image_centre_px": [
+          271.26227951049805,
+          1032.870101928711
+        ],
+        "face_type": "ignore",
+        "block_level": null,
+        "expected_marker_z_mm": null,
+        "expected_center_z_mm": null
+      }
+    },
+    "009-block-top_left_edge": {
+      "face_1": {
+        "image_centre_px": [
+          422.1105194091797,
+          144.76894760131836
+        ],
+        "face_type": "ignore",
+        "block_level": null,
+        "expected_marker_z_mm": null,
+        "expected_center_z_mm": null
+      },
+      "face_2": {
+        "image_centre_px": [
+          582.5834808349609,
+          216.43162155151367
+        ],
+        "face_type": "top",
+        "block_level": 1,
+        "expected_marker_z_mm": 110,
+        "expected_center_z_mm": 55
+      },
+      "face_3": {
+        "image_centre_px": [
+          584.2991638183594,
+          240.01335525512695
+        ],
+        "face_type": "side",
+        "block_level": 1,
+        "expected_marker_z_mm": 55,
+        "expected_center_z_mm": 55
+      },
+      "face_4": {
+        "image_centre_px": [
+          271.50951385498047,
+          1032.8307037353516
+        ],
+        "face_type": "ignore",
+        "block_level": null,
+        "expected_marker_z_mm": null,
+        "expected_center_z_mm": null
+      }
+    },
+    "010-block-bottom_left_edge": {
+      "face_1": {
+        "image_centre_px": [
+          88.39449977874756,
+          859.9888610839844
+        ],
+        "face_type": "top",
+        "block_level": 1,
+        "expected_marker_z_mm": 110,
+        "expected_center_z_mm": 55
+      },
+      "face_2": {
+        "image_centre_px": [
+          271.24671173095703,
+          1032.8267059326172
+        ],
+        "face_type": "ignore",
+        "block_level": null,
+        "expected_marker_z_mm": null,
+        "expected_center_z_mm": null
+      }
+    },
+    "011-stack3-near_center": {
+      "face_1": {
+        "image_centre_px": [
+          975.5877380371094,
+          914.5317687988281
+        ],
+        "face_type": "top",
+        "block_level": 3,
+        "expected_marker_z_mm": 330,
+        "expected_center_z_mm": 275
+      }
+    },
+    "012-stack3-mid_center": {
+      "face_1": {
+        "image_centre_px": [
+          420.0,
+          143.75
+        ],
+        "face_type": "ignore",
+        "block_level": null,
+        "expected_marker_z_mm": null,
+        "expected_center_z_mm": null
+      },
+      "face_2": {
+        "image_centre_px": [
+          976.3079223632812,
+          350.6881561279297
+        ],
+        "face_type": "top",
+        "block_level": 3,
+        "expected_marker_z_mm": 330,
+        "expected_center_z_mm": 275
+      },
+      "face_3": {
+        "image_centre_px": [
+          976.2760162353516,
+          388.26397705078125
+        ],
+        "face_type": "side",
+        "block_level": 3,
+        "expected_marker_z_mm": 275,
+        "expected_center_z_mm": 275
+      },
+      "face_4": {
+        "image_centre_px": [
+          972.9949645996094,
+          423.0204086303711
+        ],
+        "face_type": "side",
+        "block_level": 2,
+        "expected_marker_z_mm": 165,
+        "expected_center_z_mm": 165
+      },
+      "face_5": {
+        "image_centre_px": [
+          973.6999359130859,
+          454.16307067871094
+        ],
+        "face_type": "side",
+        "block_level": 1,
+        "expected_marker_z_mm": 55,
+        "expected_center_z_mm": 55
+      },
+      "face_6": {
+        "image_centre_px": [
+          313.5,
+          1114.25
+        ],
+        "face_type": "ignore",
+        "block_level": null,
+        "expected_marker_z_mm": null,
+        "expected_center_z_mm": null
+      }
+    },
+    "013-stack3-far_center": {
+      "face_1": {
+        "image_centre_px": [
+          992.2093963623047,
+          161.74273681640625
+        ],
+        "face_type": "top",
+        "block_level": 3,
+        "expected_marker_z_mm": 330,
+        "expected_center_z_mm": 275
+      },
+      "face_2": {
+        "image_centre_px": [
+          992.0353088378906,
+          189.03597259521484
+        ],
+        "face_type": "side",
+        "block_level": 3,
+        "expected_marker_z_mm": 275,
+        "expected_center_z_mm": 275
+      },
+      "face_3": {
+        "image_centre_px": [
+          990.6091918945312,
+          223.20247268676758
+        ],
+        "face_type": "side",
+        "block_level": 2,
+        "expected_marker_z_mm": 165,
+        "expected_center_z_mm": 165
+      },
+      "face_4": {
+        "image_centre_px": [
+          989.0833129882812,
+          254.2792510986328
+        ],
+        "face_type": "side",
+        "block_level": 1,
+        "expected_marker_z_mm": 55,
+        "expected_center_z_mm": 55
+      },
+      "face_5": {
+        "image_centre_px": [
+          313.0,
+          1114.25
+        ],
+        "face_type": "ignore",
+        "block_level": null,
+        "expected_marker_z_mm": null,
+        "expected_center_z_mm": null
+      }
+    },
+    "014-stack3-top_left_edge": {
+      "face_1": {
+        "image_centre_px": [
+          543.3371734619141,
+          146.23703384399414
+        ],
+        "face_type": "top",
+        "block_level": 3,
+        "expected_marker_z_mm": 330,
+        "expected_center_z_mm": 275
+      },
+      "face_2": {
+        "image_centre_px": [
+          544.8568878173828,
+          174.00222778320312
+        ],
+        "face_type": "side",
+        "block_level": 3,
+        "expected_marker_z_mm": 275,
+        "expected_center_z_mm": 275
+      },
+      "face_3": {
+        "image_centre_px": [
+          564.4838562011719,
+          208.3867416381836
+        ],
+        "face_type": "side",
+        "block_level": 2,
+        "expected_marker_z_mm": 165,
+        "expected_center_z_mm": 165
+      },
+      "face_4": {
+        "image_centre_px": [
+          583.1599884033203,
+          240.82407760620117
+        ],
+        "face_type": "side",
+        "block_level": 1,
+        "expected_marker_z_mm": 55,
+        "expected_center_z_mm": 55
+      },
+      "face_5": {
+        "image_centre_px": [
+          313.1086196899414,
+          1114.4254455566406
+        ],
+        "face_type": "ignore",
+        "block_level": null,
+        "expected_marker_z_mm": null,
+        "expected_center_z_mm": null
+      }
+    },
+    "015-stack3-bottom_left_edge": {
+      "face_1": {
+        "image_centre_px": [
+          420.45960235595703,
+          143.6702117919922
+        ],
+        "face_type": "ignore",
+        "block_level": null,
+        "expected_marker_z_mm": null,
+        "expected_center_z_mm": null
+      },
+      "face_2": {
+        "image_centre_px": [
+          313.6609649658203,
+          1114.3900451660156
+        ],
+        "face_type": "ignore",
+        "block_level": null,
+        "expected_marker_z_mm": null,
+        "expected_center_z_mm": null
+      }
+    },
+    "016-marker-top_right_edge": {
+      "face_1": {
+        "image_centre_px": [
+          1386.4580688476562,
+          277.1396713256836
+        ],
+        "face_type": "bare",
+        "block_level": 0,
+        "expected_marker_z_mm": 0,
+        "expected_center_z_mm": null
+      }
+    },
+    "017-marker-bottom_right_edge": {
+      "face_1": {
+        "image_centre_px": [
+          1780.5676879882812,
+          895.097412109375
+        ],
+        "face_type": "bare",
+        "block_level": 0,
+        "expected_marker_z_mm": 0,
+        "expected_center_z_mm": null
+      },
+      "face_2": {
+        "image_centre_px": [
+          314.7756805419922,
+          1116.9436950683594
+        ],
+        "face_type": "ignore",
+        "block_level": null,
+        "expected_marker_z_mm": null,
+        "expected_center_z_mm": null
+      }
+    },
+    "018-block-top_right_edge": {
+      "face_1": {
+        "image_centre_px": [
+          1387.6982727050781,
+          245.47724533081055
+        ],
+        "face_type": "top",
+        "block_level": 1,
+        "expected_marker_z_mm": 110,
+        "expected_center_z_mm": 55
+      },
+      "face_2": {
+        "image_centre_px": [
+          1384.3250732421875,
+          269.2583770751953
+        ],
+        "face_type": "side",
+        "block_level": 1,
+        "expected_marker_z_mm": 55,
+        "expected_center_z_mm": 55
+      },
+      "face_3": {
+        "image_centre_px": [
+          314.25,
+          1116.75
+        ],
+        "face_type": "ignore",
+        "block_level": null,
+        "expected_marker_z_mm": null,
+        "expected_center_z_mm": null
+      }
+    },
+    "019-block-bottom_right_edge": {
+      "face_1": {
+        "image_centre_px": [
+          1826.2947082519531,
+          897.0471343994141
+        ],
+        "face_type": "top",
+        "block_level": 1,
+        "expected_marker_z_mm": 110,
+        "expected_center_z_mm": 55
+      },
+      "face_2": {
+        "image_centre_px": [
+          315.35833740234375,
+          1116.7717895507812
+        ],
+        "face_type": "ignore",
+        "block_level": null,
+        "expected_marker_z_mm": null,
+        "expected_center_z_mm": null
+      }
+    },
+    "020-stack3-top_right_edge": {
+      "face_1": {
+        "image_centre_px": [
+          1423.2090454101562,
+          178.10890197753906
+        ],
+        "face_type": "top",
+        "block_level": 3,
+        "expected_marker_z_mm": 330,
+        "expected_center_z_mm": 275
+      },
+      "face_2": {
+        "image_centre_px": [
+          1420.7705993652344,
+          204.4619140625
+        ],
+        "face_type": "side",
+        "block_level": 3,
+        "expected_marker_z_mm": 275,
+        "expected_center_z_mm": 275
+      },
+      "face_3": {
+        "image_centre_px": [
+          1400.8176574707031,
+          238.3437271118164
+        ],
+        "face_type": "side",
+        "block_level": 2,
+        "expected_marker_z_mm": 165,
+        "expected_center_z_mm": 165
+      },
+      "face_4": {
+        "image_centre_px": [
+          1383.719482421875,
+          270.4479675292969
+        ],
+        "face_type": "side",
+        "block_level": 1,
+        "expected_marker_z_mm": 55,
+        "expected_center_z_mm": 55
+      },
+      "face_5": {
+        "image_centre_px": [
+          314.6831512451172,
+          1116.6643981933594
+        ],
+        "face_type": "ignore",
+        "block_level": null,
+        "expected_marker_z_mm": null,
+        "expected_center_z_mm": null
+      }
+    },
+    "021-stack3-bottom_right_edge": {
+      "face_1": {
+        "image_centre_px": [
+          314.5768013000488,
+          1116.78515625
+        ],
+        "face_type": "ignore",
+        "block_level": null,
+        "expected_marker_z_mm": null,
+        "expected_center_z_mm": null
+      }
+    }
+  },
+  "out_of_fov_scenes": [
+    "015-stack3-bottom_left_edge",
+    "021-stack3-bottom_right_edge"
+  ]
+}

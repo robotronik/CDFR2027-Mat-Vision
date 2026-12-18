@@ -244,3 +244,12 @@ motion sequence 3's 150 full-resolution PNGs with timing/focus metadata. The two
 earlier block datasets remain in datasets/; they are not duplicated. Raw sequence
 1 remains local, and sequence 2 was reported unsuccessful. Filtering has not yet
 been evaluated. Machine-local active calibration and production code are unchanged.
+
+## Edge-fit corner refinement experiment
+
+The [offline edge-fit study](edgefit/README.md) includes the first 105-image
+comparison, fixed algorithm parameters, per-face XYZ/yaw statistics, rejection
+counts and diagnostic crops. Aggregate stability improved, but some top faces
+were rejected and some accepted poses became worse. See the
+[full measured results](edgefit/results/105-images-01/README.md) before considering
+live integration. Production corner refinement is unchanged by that experiment.

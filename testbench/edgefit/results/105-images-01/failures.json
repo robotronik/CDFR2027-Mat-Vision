@@ -1,0 +1,416 @@
+[
+  {
+    "method": "A_current",
+    "scene": "004-marker-top_left_edge",
+    "file": "frame-001.png",
+    "face": "face_1",
+    "face_type": "bare",
+    "success": false,
+    "error": "not_detected"
+  },
+  {
+    "method": "B_edge_encoded",
+    "scene": "004-marker-top_left_edge",
+    "file": "frame-001.png",
+    "face": "face_1",
+    "face_type": "bare",
+    "success": false,
+    "error": "not_detected"
+  },
+  {
+    "method": "C_edge_linear",
+    "scene": "004-marker-top_left_edge",
+    "file": "frame-001.png",
+    "face": "face_1",
+    "face_type": "bare",
+    "success": false,
+    "error": "not_detected"
+  },
+  {
+    "method": "D_coarse_control",
+    "scene": "004-marker-top_left_edge",
+    "file": "frame-001.png",
+    "face": "face_1",
+    "face_type": "bare",
+    "success": false,
+    "error": "not_detected"
+  },
+  {
+    "method": "A_current",
+    "scene": "004-marker-top_left_edge",
+    "file": "frame-002.png",
+    "face": "face_1",
+    "face_type": "bare",
+    "success": false,
+    "error": "not_detected"
+  },
+  {
+    "method": "B_edge_encoded",
+    "scene": "004-marker-top_left_edge",
+    "file": "frame-002.png",
+    "face": "face_1",
+    "face_type": "bare",
+    "success": false,
+    "error": "not_detected"
+  },
+  {
+    "method": "C_edge_linear",
+    "scene": "004-marker-top_left_edge",
+    "file": "frame-002.png",
+    "face": "face_1",
+    "face_type": "bare",
+    "success": false,
+    "error": "not_detected"
+  },
+  {
+    "method": "D_coarse_control",
+    "scene": "004-marker-top_left_edge",
+    "file": "frame-002.png",
+    "face": "face_1",
+    "face_type": "bare",
+    "success": false,
+    "error": "not_detected"
+  },
+  {
+    "method": "A_current",
+    "scene": "004-marker-top_left_edge",
+    "file": "frame-003.png",
+    "face": "face_1",
+    "face_type": "bare",
+    "success": false,
+    "error": "not_detected"
+  },
+  {
+    "method": "B_edge_encoded",
+    "scene": "004-marker-top_left_edge",
+    "file": "frame-003.png",
+    "face": "face_1",
+    "face_type": "bare",
+    "success": false,
+    "error": "not_detected"
+  },
+  {
+    "method": "C_edge_linear",
+    "scene": "004-marker-top_left_edge",
+    "file": "frame-003.png",
+    "face": "face_1",
+    "face_type": "bare",
+    "success": false,
+    "error": "not_detected"
+  },
+  {
+    "method": "D_coarse_control",
+    "scene": "004-marker-top_left_edge",
+    "file": "frame-003.png",
+    "face": "face_1",
+    "face_type": "bare",
+    "success": false,
+    "error": "not_detected"
+  },
+  {
+    "method": "B_edge_encoded",
+    "scene": "014-stack3-top_left_edge",
+    "file": "frame-001.png",
+    "face": "face_1",
+    "face_type": "top",
+    "success": false,
+    "error": "refinement_rejected:edge_2:too_few_crossings"
+  },
+  {
+    "method": "C_edge_linear",
+    "scene": "014-stack3-top_left_edge",
+    "file": "frame-001.png",
+    "face": "face_1",
+    "face_type": "top",
+    "success": false,
+    "error": "refinement_rejected:edge_2:too_few_crossings"
+  },
+  {
+    "method": "B_edge_encoded",
+    "scene": "014-stack3-top_left_edge",
+    "file": "frame-002.png",
+    "face": "face_1",
+    "face_type": "top",
+    "success": false,
+    "error": "refinement_rejected:edge_2:too_few_crossings"
+  },
+  {
+    "method": "C_edge_linear",
+    "scene": "014-stack3-top_left_edge",
+    "file": "frame-002.png",
+    "face": "face_1",
+    "face_type": "top",
+    "success": false,
+    "error": "refinement_rejected:edge_2:too_few_crossings"
+  },
+  {
+    "method": "B_edge_encoded",
+    "scene": "014-stack3-top_left_edge",
+    "file": "frame-003.png",
+    "face": "face_1",
+    "face_type": "top",
+    "success": false,
+    "error": "refinement_rejected:edge_2:too_few_crossings"
+  },
+  {
+    "method": "C_edge_linear",
+    "scene": "014-stack3-top_left_edge",
+    "file": "frame-003.png",
+    "face": "face_1",
+    "face_type": "top",
+    "success": false,
+    "error": "refinement_rejected:edge_2:too_few_crossings"
+  },
+  {
+    "method": "B_edge_encoded",
+    "scene": "014-stack3-top_left_edge",
+    "file": "frame-004.png",
+    "face": "face_1",
+    "face_type": "top",
+    "success": false,
+    "error": "refinement_rejected:edge_2:too_few_crossings"
+  },
+  {
+    "method": "C_edge_linear",
+    "scene": "014-stack3-top_left_edge",
+    "file": "frame-004.png",
+    "face": "face_1",
+    "face_type": "top",
+    "success": false,
+    "error": "refinement_rejected:edge_2:too_few_crossings"
+  },
+  {
+    "method": "B_edge_encoded",
+    "scene": "014-stack3-top_left_edge",
+    "file": "frame-005.png",
+    "face": "face_1",
+    "face_type": "top",
+    "success": false,
+    "error": "refinement_rejected:edge_2:too_few_crossings"
+  },
+  {
+    "method": "C_edge_linear",
+    "scene": "014-stack3-top_left_edge",
+    "file": "frame-005.png",
+    "face": "face_1",
+    "face_type": "top",
+    "success": false,
+    "error": "refinement_rejected:edge_2:too_few_crossings"
+  },
+  {
+    "method": "A_current",
+    "scene": "016-marker-top_right_edge",
+    "file": "frame-002.png",
+    "face": "face_1",
+    "face_type": "bare",
+    "success": false,
+    "error": "not_detected"
+  },
+  {
+    "method": "B_edge_encoded",
+    "scene": "016-marker-top_right_edge",
+    "file": "frame-002.png",
+    "face": "face_1",
+    "face_type": "bare",
+    "success": false,
+    "error": "not_detected"
+  },
+  {
+    "method": "C_edge_linear",
+    "scene": "016-marker-top_right_edge",
+    "file": "frame-002.png",
+    "face": "face_1",
+    "face_type": "bare",
+    "success": false,
+    "error": "not_detected"
+  },
+  {
+    "method": "D_coarse_control",
+    "scene": "016-marker-top_right_edge",
+    "file": "frame-002.png",
+    "face": "face_1",
+    "face_type": "bare",
+    "success": false,
+    "error": "not_detected"
+  },
+  {
+    "method": "A_current",
+    "scene": "016-marker-top_right_edge",
+    "file": "frame-005.png",
+    "face": "face_1",
+    "face_type": "bare",
+    "success": false,
+    "error": "not_detected"
+  },
+  {
+    "method": "B_edge_encoded",
+    "scene": "016-marker-top_right_edge",
+    "file": "frame-005.png",
+    "face": "face_1",
+    "face_type": "bare",
+    "success": false,
+    "error": "not_detected"
+  },
+  {
+    "method": "C_edge_linear",
+    "scene": "016-marker-top_right_edge",
+    "file": "frame-005.png",
+    "face": "face_1",
+    "face_type": "bare",
+    "success": false,
+    "error": "not_detected"
+  },
+  {
+    "method": "D_coarse_control",
+    "scene": "016-marker-top_right_edge",
+    "file": "frame-005.png",
+    "face": "face_1",
+    "face_type": "bare",
+    "success": false,
+    "error": "not_detected"
+  },
+  {
+    "method": "A_current",
+    "scene": "018-block-top_right_edge",
+    "file": "frame-002.png",
+    "face": "face_1",
+    "face_type": "top",
+    "success": false,
+    "error": "not_detected"
+  },
+  {
+    "method": "B_edge_encoded",
+    "scene": "018-block-top_right_edge",
+    "file": "frame-002.png",
+    "face": "face_1",
+    "face_type": "top",
+    "success": false,
+    "error": "not_detected"
+  },
+  {
+    "method": "C_edge_linear",
+    "scene": "018-block-top_right_edge",
+    "file": "frame-002.png",
+    "face": "face_1",
+    "face_type": "top",
+    "success": false,
+    "error": "not_detected"
+  },
+  {
+    "method": "D_coarse_control",
+    "scene": "018-block-top_right_edge",
+    "file": "frame-002.png",
+    "face": "face_1",
+    "face_type": "top",
+    "success": false,
+    "error": "not_detected"
+  },
+  {
+    "method": "B_edge_encoded",
+    "scene": "018-block-top_right_edge",
+    "file": "frame-003.png",
+    "face": "face_1",
+    "face_type": "top",
+    "success": false,
+    "error": "refinement_rejected:edge_2:insufficient_line_support"
+  },
+  {
+    "method": "C_edge_linear",
+    "scene": "018-block-top_right_edge",
+    "file": "frame-003.png",
+    "face": "face_1",
+    "face_type": "top",
+    "success": false,
+    "error": "refinement_rejected:edge_2:insufficient_line_support"
+  },
+  {
+    "method": "B_edge_encoded",
+    "scene": "020-stack3-top_right_edge",
+    "file": "frame-001.png",
+    "face": "face_1",
+    "face_type": "top",
+    "success": false,
+    "error": "refinement_rejected:edge_2:too_few_crossings"
+  },
+  {
+    "method": "C_edge_linear",
+    "scene": "020-stack3-top_right_edge",
+    "file": "frame-001.png",
+    "face": "face_1",
+    "face_type": "top",
+    "success": false,
+    "error": "refinement_rejected:edge_2:too_few_crossings"
+  },
+  {
+    "method": "B_edge_encoded",
+    "scene": "020-stack3-top_right_edge",
+    "file": "frame-002.png",
+    "face": "face_1",
+    "face_type": "top",
+    "success": false,
+    "error": "refinement_rejected:edge_2:too_few_crossings"
+  },
+  {
+    "method": "C_edge_linear",
+    "scene": "020-stack3-top_right_edge",
+    "file": "frame-002.png",
+    "face": "face_1",
+    "face_type": "top",
+    "success": false,
+    "error": "refinement_rejected:edge_2:too_few_crossings"
+  },
+  {
+    "method": "B_edge_encoded",
+    "scene": "020-stack3-top_right_edge",
+    "file": "frame-003.png",
+    "face": "face_1",
+    "face_type": "top",
+    "success": false,
+    "error": "refinement_rejected:edge_2:too_few_crossings"
+  },
+  {
+    "method": "C_edge_linear",
+    "scene": "020-stack3-top_right_edge",
+    "file": "frame-003.png",
+    "face": "face_1",
+    "face_type": "top",
+    "success": false,
+    "error": "refinement_rejected:edge_2:too_few_crossings"
+  },
+  {
+    "method": "B_edge_encoded",
+    "scene": "020-stack3-top_right_edge",
+    "file": "frame-004.png",
+    "face": "face_1",
+    "face_type": "top",
+    "success": false,
+    "error": "refinement_rejected:edge_2:too_few_crossings"
+  },
+  {
+    "method": "C_edge_linear",
+    "scene": "020-stack3-top_right_edge",
+    "file": "frame-004.png",
+    "face": "face_1",
+    "face_type": "top",
+    "success": false,
+    "error": "refinement_rejected:edge_2:too_few_crossings"
+  },
+  {
+    "method": "B_edge_encoded",
+    "scene": "020-stack3-top_right_edge",
+    "file": "frame-005.png",
+    "face": "face_1",
+    "face_type": "top",
+    "success": false,
+    "error": "refinement_rejected:edge_2:too_few_crossings"
+  },
+  {
+    "method": "C_edge_linear",
+    "scene": "020-stack3-top_right_edge",
+    "file": "frame-005.png",
+    "face": "face_1",
+    "face_type": "top",
+    "success": false,
+    "error": "refinement_rejected:edge_2:too_few_crossings"
+  }
+]
